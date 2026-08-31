@@ -1,0 +1,1921 @@
+{
+  "module": "speaking",
+  "testCount": 30,
+  "tests": [
+    {
+      "id": "stest-1",
+      "number": 1,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Hometown",
+            "questions": [
+              "Where is your hometown?",
+              "What do you like most about living there?",
+              "Has your hometown changed much since you were a child?",
+              "Would you like to continue living there in the future?"
+            ]
+          },
+          {
+            "topic": "Daily Routine",
+            "questions": [
+              "Can you describe a typical day for you?",
+              "What part of your day do you enjoy the most?",
+              "Do you prefer to plan your day in advance, or be more spontaneous?",
+              "Has your daily routine changed much in the last few years?"
+            ]
+          },
+          {
+            "topic": "Free Time",
+            "questions": [
+              "What do you usually do in your free time?",
+              "Do you prefer spending free time alone or with other people?",
+              "Did your hobbies change as you got older?",
+              "Is free time important to you? Why?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a book you have recently read",
+        "bulletPoints": [
+          "what the book was about",
+          "why you decided to read it",
+          "how long it took you to read",
+          "and explain whether you would recommend it to others"
+        ],
+        "followUps": [
+          "Do you usually finish books you start, or do you sometimes give up?",
+          "Do you prefer reading physical books or e-books?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Do you think reading habits are changing in your country?",
+          "Why do some people prefer watching a film to reading the book it's based on?",
+          "Should schools do more to encourage children to read for pleasure?",
+          "How might technology change the way people read in the future?",
+          "Do you think it's important for adults to keep reading throughout their lives? Why?"
+        ]
+      }
+    },
+    {
+      "id": "stest-2",
+      "number": 2,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Work or Studies",
+            "questions": [
+              "Do you work or are you a student?",
+              "What do you like most about your job or course?",
+              "Is there anything you'd like to change about it?",
+              "What are your plans for the future in this area?"
+            ]
+          },
+          {
+            "topic": "Food",
+            "questions": [
+              "What kind of food do you enjoy most?",
+              "Do you prefer cooking at home or eating out?",
+              "Has your diet changed much over the years?",
+              "Is food an important part of celebrations in your culture?"
+            ]
+          },
+          {
+            "topic": "Weather",
+            "questions": [
+              "What's the weather like in your country at this time of year?",
+              "What's your favourite type of weather?",
+              "Does weather affect your mood?",
+              "How do people in your country usually talk about the weather?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a memorable trip you have taken",
+        "bulletPoints": [
+          "where you went",
+          "who you went with",
+          "what you did there",
+          "and explain why this trip was memorable for you"
+        ],
+        "followUps": [
+          "Would you like to go back to that place again?",
+          "How is travelling now different from when you were younger?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "What are the benefits of travelling to other countries?",
+          "Do you think tourism can have negative effects on local communities?",
+          "How has technology changed the way people plan trips?",
+          "Some people say travelling is the best form of education — do you agree?",
+          "Do you think people will travel more or less in the future?"
+        ]
+      }
+    },
+    {
+      "id": "stest-3",
+      "number": 3,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Family",
+            "questions": [
+              "Do you have a large or small family?",
+              "Who are you closest to in your family?",
+              "How often do you see your extended family?",
+              "Do you think family is as important to young people today as it was in the past?"
+            ]
+          },
+          {
+            "topic": "Technology",
+            "questions": [
+              "How much time do you spend using technology each day?",
+              "What piece of technology could you not live without?",
+              "Has technology made your daily life easier or more complicated?",
+              "Do you think you spend too much time on your phone?"
+            ]
+          },
+          {
+            "topic": "Weekends",
+            "questions": [
+              "What do you usually do at weekends?",
+              "Do you prefer busy weekends or relaxing ones?",
+              "Do you spend weekends differently in different seasons?",
+              "Is a two-day weekend enough, in your opinion?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a skill you would like to learn",
+        "bulletPoints": [
+          "what the skill is",
+          "why you want to learn it",
+          "how you would go about learning it",
+          "and explain how this skill would benefit you"
+        ],
+        "followUps": [
+          "Do you think it's harder to learn new skills as an adult?",
+          "What's the best way to stay motivated when learning something new?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "What skills do you think are most useful in today's job market?",
+          "Should schools focus more on practical skills or academic knowledge?",
+          "Do you think online courses are as effective as in-person learning?",
+          "How important is it for people to keep learning throughout their careers?",
+          "Do you think some skills will become less important because of AI and automation?"
+        ]
+      }
+    },
+    {
+      "id": "stest-4",
+      "number": 4,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Home / Accommodation",
+            "questions": [
+              "Can you describe the place where you currently live?",
+              "What's your favourite room in your home?",
+              "Would you prefer to live in a house or an apartment?",
+              "What changes would you like to make to your home?"
+            ]
+          },
+          {
+            "topic": "Books & Reading",
+            "questions": [
+              "Do you enjoy reading? What kind of books do you like?",
+              "Did you read a lot as a child?",
+              "Do you prefer fiction or non-fiction books?",
+              "Where do you usually get your books from?"
+            ]
+          },
+          {
+            "topic": "Sports",
+            "questions": [
+              "Do you play any sports?",
+              "What sport do you enjoy watching most?",
+              "Did you do much sport when you were at school?",
+              "Do you think sport is important for children to learn?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a piece of clothing you like to wear",
+        "bulletPoints": [
+          "what the item of clothing is",
+          "when you usually wear it",
+          "where you got it from",
+          "and explain why you like wearing it"
+        ],
+        "followUps": [
+          "Do you think fashion is important to people in your country?",
+          "How has the way people dress changed over the last generation?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think fashion trends change so quickly nowadays?",
+          "Do you think people spend too much money on clothes?",
+          "How has online shopping changed the way people buy clothing?",
+          "Should schools require students to wear a uniform? Why or why not?",
+          "Do you think clothing says something about a person's personality?"
+        ]
+      }
+    },
+    {
+      "id": "stest-5",
+      "number": 5,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Neighbours",
+            "questions": [
+              "Do you know the people who live near you?",
+              "What makes someone a good neighbour, in your opinion?",
+              "Have your neighbours ever helped you with anything?",
+              "Do you think people are less close to their neighbours than in the past?"
+            ]
+          },
+          {
+            "topic": "Music",
+            "questions": [
+              "What kind of music do you like to listen to?",
+              "Do you play a musical instrument?",
+              "Did your taste in music change as you got older?",
+              "Do you prefer listening to music alone or with others?"
+            ]
+          },
+          {
+            "topic": "Public Holidays",
+            "questions": [
+              "What is your favourite public holiday in your country?",
+              "How do you usually spend public holidays?",
+              "Are there any public holidays you think should be added?",
+              "Do you think public holidays are important for a society?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a memorable meal you had",
+        "bulletPoints": [
+          "where and when you had this meal",
+          "who you were with",
+          "what you ate",
+          "and explain why this meal was memorable"
+        ],
+        "followUps": [
+          "Do you think it's important for families to eat meals together?",
+          "How have eating habits in your country changed in recent years?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think food is such an important part of many cultures?",
+          "Do you think fast food has had a negative effect on society?",
+          "How has technology changed the way people cook and eat?",
+          "Should restaurants be required to display nutritional information?",
+          "Do you think traditional recipes will be lost as lifestyles become busier?"
+        ]
+      }
+    },
+    {
+      "id": "stest-6",
+      "number": 6,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Transportation",
+            "questions": [
+              "How do you usually travel to work or study?",
+              "Do you prefer public transport or driving yourself?",
+              "Has the way you travel changed in recent years?",
+              "What could be done to improve transport in your city?"
+            ]
+          },
+          {
+            "topic": "Photography",
+            "questions": [
+              "Do you enjoy taking photographs?",
+              "What do you usually take photos of?",
+              "Do you prefer looking at printed photos or photos on a screen?",
+              "How has photography changed since smartphones became common?"
+            ]
+          },
+          {
+            "topic": "Childhood",
+            "questions": [
+              "What is one of your favourite memories from childhood?",
+              "Did you grow up in a big city or a small town?",
+              "Who did you spend most of your time with as a child?",
+              "Would you say your childhood was a happy one?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a photo that means a lot to you",
+        "bulletPoints": [
+          "when this photo was taken",
+          "who or what is in the photo",
+          "why you took or kept this photo",
+          "and explain why this photo is meaningful to you"
+        ],
+        "followUps": [
+          "Do you think people take too many photos nowadays?",
+          "How do you think people will store and share photos in the future?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "How has smartphone photography changed the way people document their lives?",
+          "Do you think photos can accurately capture a memory or experience?",
+          "What role does photography play in journalism and reporting news?",
+          "Should there be limits on how much personal photography is shared online?",
+          "Do you think professional photography will remain valuable as technology improves?"
+        ]
+      }
+    },
+    {
+      "id": "stest-7",
+      "number": 7,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Friends",
+            "questions": [
+              "How would you describe a good friend?",
+              "Do you have a lot of friends, or a small close group?",
+              "How did you meet your closest friend?",
+              "Is it easy for you to make new friends?"
+            ]
+          },
+          {
+            "topic": "Cooking",
+            "questions": [
+              "Do you enjoy cooking?",
+              "Who taught you how to cook?",
+              "What's a dish you cook often?",
+              "Do you think cooking is an important life skill?"
+            ]
+          },
+          {
+            "topic": "Seasons",
+            "questions": [
+              "What is your favourite season of the year?",
+              "Does the season affect what activities you do?",
+              "How many seasons does your country have?",
+              "Would you prefer to live somewhere with one climate all year, or four distinct seasons?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe an outdoor activity you enjoy",
+        "bulletPoints": [
+          "what the activity is",
+          "how often you do it",
+          "who you usually do it with",
+          "and explain why you enjoy this activity"
+        ],
+        "followUps": [
+          "Do you think people spend enough time outdoors nowadays?",
+          "What are the benefits of spending time in nature?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think some people prefer indoor activities to outdoor ones?",
+          "How can cities encourage residents to spend more time outdoors?",
+          "Do you think outdoor education should be part of the school curriculum?",
+          "What effect does spending time in nature have on mental health?",
+          "Do you think access to green spaces is equal across different communities?"
+        ]
+      }
+    },
+    {
+      "id": "stest-8",
+      "number": 8,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Shopping",
+            "questions": [
+              "Do you enjoy shopping?",
+              "Do you prefer shopping online or in physical stores?",
+              "What kind of things do you usually buy?",
+              "Do you plan your purchases in advance, or buy things spontaneously?"
+            ]
+          },
+          {
+            "topic": "Animals",
+            "questions": [
+              "Do you like animals?",
+              "Did you have any pets when you were growing up?",
+              "What's your favourite animal, and why?",
+              "Are there many wild animals near where you live?"
+            ]
+          },
+          {
+            "topic": "Names",
+            "questions": [
+              "What does your name mean?",
+              "Were you named after anyone?",
+              "Do you like your name?",
+              "Is it common in your culture to change your name?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a pet you have had or would like to have",
+        "bulletPoints": [
+          "what kind of animal it is or would be",
+          "how you got it, or how you would get it",
+          "what it is or would be like",
+          "and explain how you feel or would feel about this pet"
+        ],
+        "followUps": [
+          "Do you think keeping pets is good for children?",
+          "What responsibilities come with owning a pet?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think so many people choose to keep pets?",
+          "Do you think it's ethical to keep wild animals in zoos?",
+          "How does pet ownership differ between countries or cultures?",
+          "What impact can pets have on a person's mental wellbeing?",
+          "Do you think there should be stricter laws about animal welfare?"
+        ]
+      }
+    },
+    {
+      "id": "stest-9",
+      "number": 9,
+      "part1": {
+        "topics": [
+          {
+            "topic": "The Internet",
+            "questions": [
+              "How much time do you spend online each day?",
+              "What do you mostly use the internet for?",
+              "Do you remember your life before you had regular internet access?",
+              "Do you think the internet has made life easier or more complicated?"
+            ]
+          },
+          {
+            "topic": "Newspapers",
+            "questions": [
+              "Do you read newspapers?",
+              "Do you prefer print or online news?",
+              "How do you usually get your news?",
+              "Do you think newspapers will still exist in the future?"
+            ]
+          },
+          {
+            "topic": "Handwriting",
+            "questions": [
+              "Do you write by hand often?",
+              "Do you think your handwriting is neat?",
+              "Did you enjoy handwriting practice at school?",
+              "Do you think handwriting is becoming a less important skill?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a website you use often",
+        "bulletPoints": [
+          "what the website is",
+          "how you discovered it",
+          "what you use it for",
+          "and explain why you find it useful"
+        ],
+        "followUps": [
+          "Do you think people should be more careful about their privacy online?",
+          "How has the internet changed the way people access information?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "How reliable do you think information found online generally is?",
+          "Do you think the internet has made people more or less informed?",
+          "What are the risks of children spending a lot of time online?",
+          "Should governments regulate what content is available on the internet?",
+          "Do you think face-to-face communication is being replaced by online communication?"
+        ]
+      }
+    },
+    {
+      "id": "stest-10",
+      "number": 10,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Art",
+            "questions": [
+              "Are you interested in art?",
+              "Did you study art at school?",
+              "Do you ever visit art galleries or museums?",
+              "Do you think art education is important for children?"
+            ]
+          },
+          {
+            "topic": "Advertising",
+            "questions": [
+              "Do you notice advertisements much in your daily life?",
+              "What kind of advertising do you find most effective?",
+              "Do advertisements ever influence what you buy?",
+              "Do you think there is too much advertising nowadays?"
+            ]
+          },
+          {
+            "topic": "Languages",
+            "questions": [
+              "How many languages do you speak?",
+              "Do you think it's important to learn foreign languages?",
+              "What's the most difficult part of learning a new language for you?",
+              "Would you like to learn another language in the future?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a piece of art or a painting you like",
+        "bulletPoints": [
+          "what the artwork is",
+          "where you saw it",
+          "who created it, if you know",
+          "and explain why you like this piece of art"
+        ],
+        "followUps": [
+          "Do you think art should be funded by the government?",
+          "How important is art in expressing a culture's identity?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think some people are drawn to abstract art while others prefer realistic art?",
+          "Do you think art created by AI can be considered real art?",
+          "How has the way people experience art changed with technology?",
+          "Should schools spend more time on creative subjects like art?",
+          "Do you think art can genuinely change the way people think about social issues?"
+        ]
+      }
+    },
+    {
+      "id": "stest-11",
+      "number": 11,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Celebrations",
+            "questions": [
+              "What celebrations are important in your family?",
+              "How do you usually celebrate your birthday?",
+              "Do you prefer big celebrations or small, quiet ones?",
+              "Has the way your family celebrates changed over the years?"
+            ]
+          },
+          {
+            "topic": "Punctuality",
+            "questions": [
+              "Are you usually a punctual person?",
+              "How do you feel when other people are late?",
+              "Is punctuality considered important in your culture?",
+              "What do you do to make sure you're not late for something important?"
+            ]
+          },
+          {
+            "topic": "Dreams",
+            "questions": [
+              "Do you often remember your dreams?",
+              "Do you think dreams have meaning?",
+              "Have you ever had a dream that felt very real?",
+              "Do you enjoy talking about your dreams with other people?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a celebration or festival you enjoyed",
+        "bulletPoints": [
+          "what the celebration or festival was",
+          "when and where it took place",
+          "what you did during the celebration",
+          "and explain why you enjoyed it"
+        ],
+        "followUps": [
+          "Do you think festivals are important for bringing communities together?",
+          "How do celebrations in your country compare to those in other countries?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think festivals and celebrations are important to cultures?",
+          "Do you think traditional festivals are losing their original meaning over time?",
+          "How has commercialisation affected the way people celebrate certain holidays?",
+          "Should workplaces give more time off for cultural or religious celebrations?",
+          "Do you think celebrations will look very different in the future?"
+        ]
+      }
+    },
+    {
+      "id": "stest-12",
+      "number": 12,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Maps",
+            "questions": [
+              "Are you good at reading maps?",
+              "Do you use paper maps or digital maps more often?",
+              "Have you ever gotten lost somewhere?",
+              "Do you enjoy exploring new places without a map?"
+            ]
+          },
+          {
+            "topic": "Letters and Emails",
+            "questions": [
+              "Do you ever write letters by hand?",
+              "How often do you check your email?",
+              "Do you prefer receiving a handwritten letter or an email?",
+              "Have you ever kept a letter that was important to you?"
+            ]
+          },
+          {
+            "topic": "Patience",
+            "questions": [
+              "Would you describe yourself as a patient person?",
+              "What situations test your patience the most?",
+              "Do you think patience is a skill that can be learned?",
+              "Has your level of patience changed as you've gotten older?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a letter or message you received that made you happy",
+        "bulletPoints": [
+          "who it was from",
+          "when you received it",
+          "what it said",
+          "and explain why it made you happy"
+        ],
+        "followUps": [
+          "Do you think handwritten letters will disappear completely in the future?",
+          "How has instant messaging changed the way people communicate?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "How has the speed of communication changed people's expectations of each other?",
+          "Do you think something is lost when communication becomes purely digital?",
+          "What are the advantages and disadvantages of instant messaging compared to letters?",
+          "Should schools still teach children how to write formal letters?",
+          "Do you think people express themselves differently in writing compared to speaking?"
+        ]
+      }
+    },
+    {
+      "id": "stest-13",
+      "number": 13,
+      "part1": {
+        "topics": [
+          {
+            "topic": "History",
+            "questions": [
+              "Are you interested in history?",
+              "What historical period interests you most?",
+              "Did you enjoy studying history at school?",
+              "Do you think it's important to learn about the past?"
+            ]
+          },
+          {
+            "topic": "Public Transport",
+            "questions": [
+              "Is public transport good where you live?",
+              "What form of public transport do you use most often?",
+              "Do you think public transport should be free?",
+              "How could public transport in your city be improved?"
+            ]
+          },
+          {
+            "topic": "Colours",
+            "questions": [
+              "What's your favourite colour?",
+              "Do you think colours can affect people's mood?",
+              "Does the colour of a room matter to you?",
+              "Are certain colours more popular in your culture than others?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a historical place you have visited",
+        "bulletPoints": [
+          "where this place is",
+          "when you visited it",
+          "what you saw and did there",
+          "and explain why this place is historically important"
+        ],
+        "followUps": [
+          "Do you think historical sites should be preserved even if it's costly?",
+          "How can visiting historical places help people understand the present?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think some countries invest heavily in preserving historical sites?",
+          "Do you think tourism can sometimes damage historical places?",
+          "How can technology, like virtual reality, help people experience history?",
+          "Should history taught in schools focus more on local or world history?",
+          "Do you think younger generations are less interested in history than older ones?"
+        ]
+      }
+    },
+    {
+      "id": "stest-14",
+      "number": 14,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Computers",
+            "questions": [
+              "How often do you use a computer?",
+              "What do you mainly use your computer for?",
+              "Are you good at fixing computer problems yourself?",
+              "Do you think you could manage without a computer for a week?"
+            ]
+          },
+          {
+            "topic": "Gardening",
+            "questions": [
+              "Do you enjoy gardening?",
+              "Do you have a garden or any plants at home?",
+              "Did anyone in your family enjoy gardening?",
+              "Do you think gardening is a relaxing activity?"
+            ]
+          },
+          {
+            "topic": "Weekends",
+            "questions": [
+              "What do you usually do on weekends?",
+              "Do you prefer to relax or stay busy on weekends?",
+              "Do you spend weekends differently depending on the season?",
+              "How important are weekends to you?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a garden or park you like",
+        "bulletPoints": [
+          "where this garden or park is",
+          "what it looks like",
+          "what people usually do there",
+          "and explain why you like this place"
+        ],
+        "followUps": [
+          "Do you think cities should have more green spaces?",
+          "How do parks benefit people living in urban areas?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think green spaces are important in busy cities?",
+          "Do you think urban planning generally gives enough priority to parks and gardens?",
+          "How can access to nature affect people's physical and mental health?",
+          "Should there be a limit on how much land can be used for building instead of green space?",
+          "Do you think future cities will have more or less green space than today?"
+        ]
+      }
+    },
+    {
+      "id": "stest-15",
+      "number": 15,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Sports (spectator)",
+            "questions": [
+              "Do you ever go to watch live sports events?",
+              "What's the atmosphere like at a sports event in your country?",
+              "Do you prefer watching sports live or on television?",
+              "Which sport do you think is most popular in your country?"
+            ]
+          },
+          {
+            "topic": "Hometown (revisited)",
+            "questions": [
+              "What is your hometown known for?",
+              "What do visitors usually enjoy about your hometown?",
+              "Is your hometown a good place to raise a family?",
+              "What would you show a visitor if they came to your hometown for one day?"
+            ]
+          },
+          {
+            "topic": "Free Time (revisited)",
+            "questions": [
+              "How much free time do you usually have?",
+              "What's your ideal way to spend a free afternoon?",
+              "Do you feel guilty when you're not being productive in your free time?",
+              "Do you think people value free time enough nowadays?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a sports event you watched or attended",
+        "bulletPoints": [
+          "what the event was",
+          "where and when it took place",
+          "who you were with",
+          "and explain what made this event memorable"
+        ],
+        "followUps": [
+          "Do you think major sports events benefit the cities that host them?",
+          "How has watching sport changed with modern technology?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think sport generates such strong emotions in spectators?",
+          "Do you think professional athletes are paid too much money?",
+          "How do major international sports events affect a host country's economy?",
+          "Should more funding go toward grassroots sport rather than professional sport?",
+          "Do you think e-sports should be considered a real sport?"
+        ]
+      }
+    },
+    {
+      "id": "stest-16",
+      "number": 16,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Work",
+            "questions": [
+              "What kind of work would you like to do in the future?",
+              "What's more important to you: a high salary or job satisfaction?",
+              "Do you think it's common for people to change careers nowadays?",
+              "What was your first job, or what would you like it to be?"
+            ]
+          },
+          {
+            "topic": "Technology (revisited)",
+            "questions": [
+              "What piece of technology do you use most in a typical day?",
+              "Do you find it easy to learn how to use new technology?",
+              "Is there any technology you think is overrated?",
+              "How do you think technology will change in the next ten years?"
+            ]
+          },
+          {
+            "topic": "Weather (revisited)",
+            "questions": [
+              "Do you check the weather forecast often?",
+              "How does bad weather usually affect your plans?",
+              "Have you experienced any extreme weather?",
+              "Do you think weather patterns are changing where you live?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a job you would like to have in the future",
+        "bulletPoints": [
+          "what the job is",
+          "what skills or qualifications it requires",
+          "why this job appeals to you",
+          "and explain what steps you would need to take to get this job"
+        ],
+        "followUps": [
+          "Do you think job satisfaction matters more than salary?",
+          "How is the modern workplace different from workplaces in the past?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "What qualities make someone successful in their career?",
+          "Do you think automation will eliminate many jobs in the coming decades?",
+          "Should people expect to change careers multiple times in their lives?",
+          "How important is work-life balance to people in your country?",
+          "Do you think remote work will remain common in the future?"
+        ]
+      }
+    },
+    {
+      "id": "stest-17",
+      "number": 17,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Family (revisited)",
+            "questions": [
+              "Who in your family are you closest to?",
+              "Do you have any family traditions?",
+              "Do you think it's important for families to spend time together?",
+              "Has your relationship with your family changed as you've grown older?"
+            ]
+          },
+          {
+            "topic": "Music (revisited)",
+            "questions": [
+              "Do you enjoy going to live music concerts?",
+              "What was the first concert you ever attended?",
+              "Do you listen to music while working or studying?",
+              "Do you think music can affect people's emotions strongly?"
+            ]
+          },
+          {
+            "topic": "Books & Reading (revisited)",
+            "questions": [
+              "What's the last book you read?",
+              "Do you prefer reading a series or standalone books?",
+              "Do you ever discuss books with other people?",
+              "Do you think reading fiction has any real benefits?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a musician or band you admire",
+        "bulletPoints": [
+          "who this musician or band is",
+          "how you first heard their music",
+          "what kind of music they make",
+          "and explain why you admire them"
+        ],
+        "followUps": [
+          "Do you think streaming has changed how musicians earn money?",
+          "Why do certain songs or artists become popular across generations?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "How has streaming technology changed the music industry?",
+          "Do you think live concerts will always remain popular despite streaming?",
+          "What role does music play in shaping a country's culture?",
+          "Should music education be a compulsory part of the school curriculum?",
+          "Do you think AI-generated music could ever replace music made by humans?"
+        ]
+      }
+    },
+    {
+      "id": "stest-18",
+      "number": 18,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Food (revisited)",
+            "questions": [
+              "What's your favourite type of cuisine?",
+              "Do you enjoy trying food from other countries?",
+              "Is there a food you disliked as a child but enjoy now?",
+              "Do you think people in your country eat healthily overall?"
+            ]
+          },
+          {
+            "topic": "Neighbours (revisited)",
+            "questions": [
+              "Do you ever spend time socialising with your neighbours?",
+              "Have you ever had a disagreement with a neighbour?",
+              "Do you think apartment living changes how people interact with neighbours?",
+              "What would you do if you had a problem with a neighbour?"
+            ]
+          },
+          {
+            "topic": "Home (revisited)",
+            "questions": [
+              "How long have you lived in your current home?",
+              "What do you think makes a house feel like a home?",
+              "Do you enjoy decorating your living space?",
+              "Would you like to move somewhere new in the future?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a restaurant you enjoyed visiting",
+        "bulletPoints": [
+          "where the restaurant is",
+          "who you went with",
+          "what you ate there",
+          "and explain why you enjoyed this restaurant"
+        ],
+        "followUps": [
+          "Do you think eating out is more popular now than in the past?",
+          "What makes a restaurant successful, in your opinion?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think eating out has become more common in many countries?",
+          "Do you think online reviews genuinely help people choose good restaurants?",
+          "How has the restaurant industry been affected by delivery apps?",
+          "Should restaurants be required to reduce food waste by law?",
+          "Do you think fine dining will remain popular as casual dining grows?"
+        ]
+      }
+    },
+    {
+      "id": "stest-19",
+      "number": 19,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Daily Routine (revisited)",
+            "questions": [
+              "What time do you usually wake up?",
+              "Does your routine change much between weekdays and weekends?",
+              "Is there a part of your daily routine you'd like to change?",
+              "Do you think having a fixed routine is a good thing?"
+            ]
+          },
+          {
+            "topic": "Shopping (revisited)",
+            "questions": [
+              "Do you enjoy browsing shops even when you don't need to buy anything?",
+              "How do you decide whether to buy something expensive?",
+              "Do you ever return things you've bought?",
+              "Do you think people buy too many things they don't need?"
+            ]
+          },
+          {
+            "topic": "Friends (revisited)",
+            "questions": [
+              "How often do you meet up with your friends?",
+              "Do you prefer having a few close friends or many acquaintances?",
+              "Have you ever lost touch with a close friend?",
+              "How do you usually stay in contact with friends who live far away?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a shop you like to visit",
+        "bulletPoints": [
+          "what kind of shop it is",
+          "where it is located",
+          "how often you visit it",
+          "and explain why you like this shop"
+        ],
+        "followUps": [
+          "Do you think small independent shops can survive against large chains?",
+          "How has online shopping changed high streets in your country?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think some people prefer shopping in person to shopping online?",
+          "Do you think online shopping has had a mostly positive or negative effect on local businesses?",
+          "How do advertisements influence people's shopping habits?",
+          "Should there be limits on how much personal data companies can collect from shoppers?",
+          "Do you think physical shops will still exist in fifty years?"
+        ]
+      }
+    },
+    {
+      "id": "stest-20",
+      "number": 20,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Social Media",
+            "questions": [
+              "Do you use social media regularly?",
+              "What do you mostly use social media for?",
+              "Have you ever taken a break from social media?",
+              "Do you think social media has a positive or negative effect on society?"
+            ]
+          },
+          {
+            "topic": "Films and TV",
+            "questions": [
+              "What kind of films do you enjoy watching?",
+              "Do you prefer watching films at the cinema or at home?",
+              "Do you often watch TV series?",
+              "Has streaming changed the way you watch films and TV?"
+            ]
+          },
+          {
+            "topic": "Childhood (revisited)",
+            "questions": [
+              "What games did you enjoy playing as a child?",
+              "Did you have a best friend when you were young?",
+              "What did you want to be when you grew up?",
+              "Do you think children today have a different childhood from yours?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a film or TV programme you enjoyed",
+        "bulletPoints": [
+          "what the film or programme was",
+          "what it was about",
+          "who you watched it with",
+          "and explain why you enjoyed it"
+        ],
+        "followUps": [
+          "Do you think streaming services have improved the quality of television?",
+          "How do you usually decide what to watch next?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "How has streaming changed the way people consume films and television?",
+          "Do you think films can influence how people think about social issues?",
+          "What effect might AI have on how films and television are made in the future?",
+          "Should there be stricter regulations on violent or explicit content in media?",
+          "Do you think cinemas will still exist in the coming decades?"
+        ]
+      }
+    },
+    {
+      "id": "stest-21",
+      "number": 21,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Studies",
+            "questions": [
+              "What did you study, or what are you currently studying?",
+              "What was your favourite subject at school?",
+              "Do you think exams are a fair way to assess students?",
+              "Would you like to study something new in the future?"
+            ]
+          },
+          {
+            "topic": "Cooking (revisited)",
+            "questions": [
+              "Do you enjoy trying new recipes?",
+              "Do you cook mostly for yourself or for other people?",
+              "What's the most difficult dish you've ever cooked?",
+              "Do you think cooking skills are declining among young people?"
+            ]
+          },
+          {
+            "topic": "Public Holidays (revisited)",
+            "questions": [
+              "Do you travel during public holidays?",
+              "How does your family usually spend the biggest holiday of the year?",
+              "Do public holidays feel different from regular weekends to you?",
+              "Should there be more public holidays in your country?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a subject you enjoyed studying at school",
+        "bulletPoints": [
+          "what the subject was",
+          "who taught you this subject",
+          "why you enjoyed it",
+          "and explain how it has been useful to you since"
+        ],
+        "followUps": [
+          "Do you think schools should let students choose more of their own subjects?",
+          "How has the way subjects are taught changed since you were at school?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Do you think the school curriculum should be the same for every student?",
+          "What subjects do you think should be given more importance in schools?",
+          "How can teachers make difficult subjects more engaging for students?",
+          "Do you think online learning is as effective as traditional classroom learning?",
+          "Should education systems focus more on practical skills or academic knowledge?"
+        ]
+      }
+    },
+    {
+      "id": "stest-22",
+      "number": 22,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Transportation (revisited)",
+            "questions": [
+              "What's your least favourite way to travel?",
+              "Do you enjoy long journeys or prefer them to be short?",
+              "Have you ever missed a bus, train, or flight?",
+              "Do you think self-driving cars will become common in your lifetime?"
+            ]
+          },
+          {
+            "topic": "Photography (revisited)",
+            "questions": [
+              "Do you like being in photos, or do you prefer taking them?",
+              "Do you edit your photos before sharing them?",
+              "Have you ever taken a photography course?",
+              "What makes a photograph a good one, in your opinion?"
+            ]
+          },
+          {
+            "topic": "Weekends (revisited)",
+            "questions": [
+              "Do you plan your weekends in advance?",
+              "What's your ideal weekend activity?",
+              "Do you spend weekends with family or friends more often?",
+              "Do you ever feel like weekends go by too quickly?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a form of transport you like to use",
+        "bulletPoints": [
+          "what form of transport it is",
+          "how often you use it",
+          "where you usually go using it",
+          "and explain why you prefer this form of transport"
+        ],
+        "followUps": [
+          "Do you think cities should invest more in public transport?",
+          "How might transport change in cities over the next twenty years?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "What are the advantages and disadvantages of owning a private car in a city?",
+          "How can governments encourage people to use public transport more?",
+          "Do you think electric vehicles will fully replace petrol vehicles?",
+          "What effect does traffic congestion have on a city's economy?",
+          "Should cities restrict car use in certain areas to reduce pollution?"
+        ]
+      }
+    },
+    {
+      "id": "stest-23",
+      "number": 23,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Animals (revisited)",
+            "questions": [
+              "Are there any animals you're afraid of?",
+              "Have you ever visited a zoo or wildlife park?",
+              "Do you think it's important to protect endangered species?",
+              "What animal do you think best represents your country?"
+            ]
+          },
+          {
+            "topic": "Sports (revisited)",
+            "questions": [
+              "Did you play any team sports growing up?",
+              "Do you think competitive sport teaches useful life skills?",
+              "Would you rather play a sport or watch it?",
+              "Do you follow any professional sports teams?"
+            ]
+          },
+          {
+            "topic": "Seasons (revisited)",
+            "questions": [
+              "Which season do you find most difficult to deal with?",
+              "Do you dress very differently depending on the season?",
+              "Does your mood change with the seasons?",
+              "What activities can only be done in a certain season where you live?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe an animal that interests you",
+        "bulletPoints": [
+          "what the animal is",
+          "where this animal is usually found",
+          "what you know about its behaviour",
+          "and explain why this animal interests you"
+        ],
+        "followUps": [
+          "Do you think humans are doing enough to protect wildlife?",
+          "How does climate change affect animal habitats?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think some species become endangered while others thrive?",
+          "Do you think zoos play a useful role in conservation?",
+          "How does habitat loss affect biodiversity in a region?",
+          "Should hunting be banned entirely to protect wildlife populations?",
+          "What can ordinary individuals do to help protect endangered animals?"
+        ]
+      }
+    },
+    {
+      "id": "stest-24",
+      "number": 24,
+      "part1": {
+        "topics": [
+          {
+            "topic": "The Internet (revisited)",
+            "questions": [
+              "What was the first thing you searched for online today?",
+              "Do you trust most of the information you find online?",
+              "Have you ever taught yourself something using online resources?",
+              "Do you think internet access should be considered a basic right?"
+            ]
+          },
+          {
+            "topic": "Music (revisited)",
+            "questions": [
+              "Do you enjoy singing, even if just casually?",
+              "Have you ever been to a music festival?",
+              "Does music help you concentrate, or does it distract you?",
+              "What kind of music did your parents listen to?"
+            ]
+          },
+          {
+            "topic": "Names (revisited)",
+            "questions": [
+              "Do people often mispronounce your name?",
+              "Would you ever consider changing your name?",
+              "How do people in your country usually choose names for babies?",
+              "Do you know anyone with an unusual name?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe an app or piece of software you find useful",
+        "bulletPoints": [
+          "what the app or software is",
+          "how you found out about it",
+          "how you use it",
+          "and explain why you find it useful"
+        ],
+        "followUps": [
+          "Do you think people rely too heavily on apps for everyday tasks?",
+          "How do you decide whether to trust a new app with your data?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "How has the growth of mobile apps changed daily life over the last decade?",
+          "Do you think app developers have enough responsibility for how their products affect users?",
+          "What are the risks of becoming too dependent on smartphone apps?",
+          "Should there be stricter rules about how apps collect and use personal data?",
+          "Do you think some traditional skills are being lost because apps now do the work for us?"
+        ]
+      }
+    },
+    {
+      "id": "stest-25",
+      "number": 25,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Art (revisited)",
+            "questions": [
+              "Have you ever tried painting or drawing yourself?",
+              "Do you have any artwork displayed in your home?",
+              "Do you prefer modern art or classical art?",
+              "Do you think everyone has some level of artistic ability?"
+            ]
+          },
+          {
+            "topic": "Family (revisited)",
+            "questions": [
+              "Do you resemble anyone in your family, in personality or appearance?",
+              "What values did your family teach you growing up?",
+              "Do you think family size has changed in your country over generations?",
+              "How do you usually stay connected with family members who live far away?"
+            ]
+          },
+          {
+            "topic": "Free Time (revisited)",
+            "questions": [
+              "Do you have a hobby you've kept for a long time?",
+              "Have you picked up any new hobbies recently?",
+              "Do you prefer active or relaxing hobbies?",
+              "Do you think hobbies are important for a balanced life?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a creative person you know or admire",
+        "bulletPoints": [
+          "who this person is",
+          "what they do that is creative",
+          "how you know about this person",
+          "and explain why you admire their creativity"
+        ],
+        "followUps": [
+          "Do you think creativity can be taught, or is it something people are born with?",
+          "How important is creativity in jobs that aren't traditionally seen as creative?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think some societies value creativity more than others?",
+          "Do you think creativity is becoming more or less important in the modern workplace?",
+          "How might AI tools change what it means to be creative?",
+          "Should creative subjects be given equal importance to academic subjects in schools?",
+          "Do you think financial pressure can stop people from pursuing creative careers?"
+        ]
+      }
+    },
+    {
+      "id": "stest-26",
+      "number": 26,
+      "part1": {
+        "topics": [
+          {
+            "topic": "History (revisited)",
+            "questions": [
+              "Is there a historical figure you find particularly interesting?",
+              "Do you enjoy watching historical documentaries or films?",
+              "Have you visited any museums recently?",
+              "Do you think your country teaches its history accurately?"
+            ]
+          },
+          {
+            "topic": "Weather (revisited)",
+            "questions": [
+              "What's the most extreme weather you've ever experienced?",
+              "Do you prefer hot or cold weather?",
+              "Does weather affect how productive you feel?",
+              "Do people in your country talk about the weather often?"
+            ]
+          },
+          {
+            "topic": "Books & Reading (revisited)",
+            "questions": [
+              "Do you have a favourite author?",
+              "Do you prefer reading before bed or during the day?",
+              "Have you ever read a book that changed how you think about something?",
+              "Do you think people read less than they used to?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe an old building or historical site",
+        "bulletPoints": [
+          "where this building or site is",
+          "what it looks like",
+          "what its history is, if you know",
+          "and explain why you find it interesting"
+        ],
+        "followUps": [
+          "Do you think old buildings should always be preserved rather than demolished?",
+          "How can cities balance modern development with protecting historical sites?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think some countries prioritise preserving old buildings more than others?",
+          "Do you think historical buildings should be adapted for modern use, or kept as they originally were?",
+          "How does rapid urban development affect a city's cultural identity?",
+          "Should there be stricter laws protecting historical sites from private development?",
+          "Do you think future generations will value preservation as much as we do today?"
+        ]
+      }
+    },
+    {
+      "id": "stest-27",
+      "number": 27,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Celebrations (revisited)",
+            "questions": [
+              "What was the best celebration you've ever attended?",
+              "Do you enjoy planning celebrations for other people?",
+              "Are gifts an important part of celebrations in your culture?",
+              "Do you prefer celebrating with a large group or a few close people?"
+            ]
+          },
+          {
+            "topic": "Technology (revisited)",
+            "questions": [
+              "What was the first piece of technology you remember owning?",
+              "Do you get frustrated when technology doesn't work properly?",
+              "Do you upgrade your devices often?",
+              "Is there any technology you deliberately avoid using?"
+            ]
+          },
+          {
+            "topic": "Daily Routine (revisited)",
+            "questions": [
+              "What's the first thing you do after waking up?",
+              "Do you follow the same routine every weekday?",
+              "How do you usually wind down before bed?",
+              "Would you like your daily routine to be more structured or more flexible?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a gift you gave or received that was special",
+        "bulletPoints": [
+          "what the gift was",
+          "who gave or received it",
+          "the occasion it was for",
+          "and explain why this gift was special"
+        ],
+        "followUps": [
+          "Do you think the value of a gift matters more than the thought behind it?",
+          "How do gift-giving customs differ between cultures?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think gift-giving is such a common practice across different cultures?",
+          "Do you think people feel pressured to spend more than they can afford on gifts?",
+          "How has online shopping changed the way people choose and give gifts?",
+          "Should children be taught about the value of giving rather than just receiving?",
+          "Do you think handmade gifts are more meaningful than store-bought ones?"
+        ]
+      }
+    },
+    {
+      "id": "stest-28",
+      "number": 28,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Hometown (revisited)",
+            "questions": [
+              "How has your hometown changed since you were young?",
+              "What's the best time of year to visit your hometown?",
+              "Do most of your friends still live in your hometown?",
+              "Would you recommend your hometown as a place to live?"
+            ]
+          },
+          {
+            "topic": "Cooking (revisited)",
+            "questions": [
+              "Do you enjoy cooking for other people?",
+              "What's a dish from your culture that you're proud of being able to cook?",
+              "Do you follow recipes exactly, or do you like to experiment?",
+              "Do you think cooking at home is healthier than eating out?"
+            ]
+          },
+          {
+            "topic": "Neighbours (revisited)",
+            "questions": [
+              "Do you think it's important to introduce yourself to new neighbours?",
+              "Have your neighbours ever caused you any problems?",
+              "Do you feel safe in the neighbourhood where you live?",
+              "What would make an ideal neighbourhood, in your opinion?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a local event or community activity",
+        "bulletPoints": [
+          "what the event or activity was",
+          "where and when it took place",
+          "who was involved",
+          "and explain what you liked about it"
+        ],
+        "followUps": [
+          "Do you think community events are important for bringing people together?",
+          "How can local governments encourage more community involvement?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think a strong sense of community matters in a neighbourhood?",
+          "Do you think people today are less involved in their local communities than in the past?",
+          "How can technology help or hurt community connections?",
+          "Should local governments invest more money in community events and spaces?",
+          "Do you think volunteering benefits the volunteer as much as the community?"
+        ]
+      }
+    },
+    {
+      "id": "stest-29",
+      "number": 29,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Work (revisited)",
+            "questions": [
+              "Do you prefer working alone or as part of a team?",
+              "What kind of work environment helps you be most productive?",
+              "Have you ever had a mentor at work or in your studies?",
+              "Do you think it's important to enjoy the work you do?"
+            ]
+          },
+          {
+            "topic": "Free Time (revisited)",
+            "questions": [
+              "Do you ever feel like you don't have enough free time?",
+              "What would you do with an extra hour of free time each day?",
+              "Do you prefer spending free time indoors or outdoors?",
+              "Has the way you spend your free time changed as you've gotten older?"
+            ]
+          },
+          {
+            "topic": "Shopping (revisited)",
+            "questions": [
+              "Do you enjoy shopping for gifts for other people?",
+              "Do you compare prices before buying something expensive?",
+              "Have you ever regretted buying something?",
+              "Do you prefer shopping alone or with someone else?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe an item of technology you recently bought",
+        "bulletPoints": [
+          "what the item was",
+          "why you decided to buy it",
+          "how you use it",
+          "and explain whether it has met your expectations"
+        ],
+        "followUps": [
+          "Do you research a lot before buying new technology?",
+          "How often do you think people should upgrade their electronic devices?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think people are drawn to buying the newest technology?",
+          "Do you think planned obsolescence is a real problem in the technology industry?",
+          "How does electronic waste affect the environment?",
+          "Should companies be required to make devices easier to repair?",
+          "Do you think people will need to own less physical technology in the future?"
+        ]
+      }
+    },
+    {
+      "id": "stest-30",
+      "number": 30,
+      "part1": {
+        "topics": [
+          {
+            "topic": "Friends (revisited)",
+            "questions": [
+              "What activities do you usually do with your friends?",
+              "Do you think it's harder to make friends as an adult?",
+              "Have your friendships changed much over time?",
+              "What do you value most in a friendship?"
+            ]
+          },
+          {
+            "topic": "Weather (revisited)",
+            "questions": [
+              "Do you enjoy rainy days, or do you find them dull?",
+              "How does the local climate affect people's lifestyle where you live?",
+              "Do you check weather apps before planning outdoor activities?",
+              "Would you ever move somewhere for the climate alone?"
+            ]
+          },
+          {
+            "topic": "Public Holidays (revisited)",
+            "questions": [
+              "Do you usually travel abroad or stay local during public holidays?",
+              "What's your favourite memory from a public holiday?",
+              "Do public holidays in your country have religious or historical origins?",
+              "Do you think it's important to keep traditional holiday customs alive?"
+            ]
+          }
+        ]
+      },
+      "part2": {
+        "cueCardTitle": "Describe a happy memory from your childhood",
+        "bulletPoints": [
+          "what the memory is",
+          "who was involved",
+          "where it took place",
+          "and explain why this memory makes you happy"
+        ],
+        "followUps": [
+          "Do you think childhood memories shape a person's adult personality?",
+          "Why do you think certain memories stay with us more clearly than others?"
+        ]
+      },
+      "part3": {
+        "questions": [
+          "Why do you think people often feel nostalgic about their childhood?",
+          "Do you think children today will have very different memories from those of previous generations?",
+          "How does memory change or become less reliable over time?",
+          "Should parents make a deliberate effort to create special memories for their children?",
+          "Do you think technology, like photos and videos, changes the way people remember their past?"
+        ]
+      }
+    }
+  ],
+  "quickPractice": {
+    "part1": [
+      {
+        "id": "qp1-1",
+        "topic": "Studies or Work",
+        "question": "What subject or field do you study or work in?"
+      },
+      {
+        "id": "qp1-2",
+        "topic": "Music",
+        "question": "What kind of music do you enjoy listening to?"
+      },
+      {
+        "id": "qp1-3",
+        "topic": "Neighbours",
+        "question": "Do you know your neighbours well?"
+      },
+      {
+        "id": "qp1-4",
+        "topic": "Cooking",
+        "question": "Do you enjoy cooking? Why or why not?"
+      },
+      {
+        "id": "qp1-5",
+        "topic": "Public Transport",
+        "question": "How do you usually travel around your city?"
+      },
+      {
+        "id": "qp1-6",
+        "topic": "Shopping",
+        "question": "Do you enjoy shopping, or do you find it stressful?"
+      },
+      {
+        "id": "qp1-7",
+        "topic": "Sport",
+        "question": "Do you play or watch any sports?"
+      },
+      {
+        "id": "qp1-8",
+        "topic": "Social Media",
+        "question": "How often do you use social media?"
+      },
+      {
+        "id": "qp1-9",
+        "topic": "Films",
+        "question": "What kind of films do you like to watch?"
+      },
+      {
+        "id": "qp1-10",
+        "topic": "Mornings",
+        "question": "Are you a morning person or a night person?"
+      },
+      {
+        "id": "qp1-11",
+        "topic": "Colours",
+        "question": "What's your favourite colour, and why?"
+      },
+      {
+        "id": "qp1-12",
+        "topic": "Gifts",
+        "question": "Do you enjoy giving gifts to other people?"
+      }
+    ],
+    "part2": [
+      {
+        "id": "qp2-1",
+        "cueCardTitle": "Describe a person who has influenced you",
+        "bulletPoints": [
+          "who this person is",
+          "how you know them",
+          "what they have done that influenced you",
+          "and explain how this influence has affected your life"
+        ]
+      },
+      {
+        "id": "qp2-2",
+        "cueCardTitle": "Describe a piece of technology you find useful",
+        "bulletPoints": [
+          "what it is",
+          "how often you use it",
+          "how you learned to use it",
+          "and explain why you find it useful"
+        ]
+      },
+      {
+        "id": "qp2-3",
+        "cueCardTitle": "Describe a place you would like to visit in the future",
+        "bulletPoints": [
+          "where it is",
+          "how you learned about this place",
+          "what you would do there",
+          "and explain why you want to go there"
+        ]
+      },
+      {
+        "id": "qp2-4",
+        "cueCardTitle": "Describe an important decision you have made",
+        "bulletPoints": [
+          "what the decision was",
+          "when you made it",
+          "what factors you considered",
+          "and explain how this decision affected your life"
+        ]
+      },
+      {
+        "id": "qp2-5",
+        "cueCardTitle": "Describe a time you helped someone",
+        "bulletPoints": [
+          "who you helped",
+          "what the situation was",
+          "what you did to help",
+          "and explain how you felt about helping them"
+        ]
+      },
+      {
+        "id": "qp2-6",
+        "cueCardTitle": "Describe a tradition or custom in your country",
+        "bulletPoints": [
+          "what the tradition is",
+          "when it takes place",
+          "how people usually celebrate or observe it",
+          "and explain why this tradition is important"
+        ]
+      },
+      {
+        "id": "qp2-7",
+        "cueCardTitle": "Describe a goal you would like to achieve",
+        "bulletPoints": [
+          "what the goal is",
+          "why this goal is important to you",
+          "what steps you need to take to achieve it",
+          "and explain how you would feel if you achieved it"
+        ]
+      },
+      {
+        "id": "qp2-8",
+        "cueCardTitle": "Describe a change you would like to make in your life",
+        "bulletPoints": [
+          "what the change is",
+          "why you want to make this change",
+          "how you plan to make it happen",
+          "and explain how this change would benefit you"
+        ]
+      }
+    ],
+    "part3": [
+      {
+        "id": "qp3-1",
+        "topic": "Technology & Society",
+        "question": "How has technology changed the way people communicate with each other?"
+      },
+      {
+        "id": "qp3-2",
+        "topic": "Technology & Society",
+        "question": "Do you think people are becoming too dependent on technology?"
+      },
+      {
+        "id": "qp3-3",
+        "topic": "Work & Careers",
+        "question": "What qualities do you think make someone a good leader?"
+      },
+      {
+        "id": "qp3-4",
+        "topic": "Work & Careers",
+        "question": "Do you think job security is less common now than in the past?"
+      },
+      {
+        "id": "qp3-5",
+        "topic": "Environment",
+        "question": "What can individuals do to help protect the environment?"
+      },
+      {
+        "id": "qp3-6",
+        "topic": "Environment",
+        "question": "Should governments do more to tackle climate change, even if it costs businesses money?"
+      },
+      {
+        "id": "qp3-7",
+        "topic": "Education",
+        "question": "Do you think university education is necessary for a successful career?"
+      },
+      {
+        "id": "qp3-8",
+        "topic": "Education",
+        "question": "How might the way children learn change over the next twenty years?"
+      },
+      {
+        "id": "qp3-9",
+        "topic": "Culture & Society",
+        "question": "How important is it for a country to preserve its traditional customs?"
+      },
+      {
+        "id": "qp3-10",
+        "topic": "Culture & Society",
+        "question": "Do you think globalisation is making cultures around the world more similar?"
+      }
+    ]
+  },
+  "scoringRubric": "Score this IELTS Speaking transcript on three criteria. Each criterion gets a band from 2 to 9 in steps of 0.5. Most real candidates score between Band 5 and Band 7.5 — reserve Band 8+ for genuinely excellent, near-native performance and Band 4 or below for weak, hard-to-follow answers.\n\n1. FLUENCY AND COHERENCE — Does the speaker keep going without long unnatural pauses or constant self-correction? Do ideas connect logically, with natural (not mechanical) linking? Can they develop a topic at length when asked to, rather than giving minimal answers? Some hesitation, filler words (\"um\", \"like\"), and false starts are normal in real speech and should not be penalised heavily on their own — judge whether they meaningfully disrupt communication or just reflect natural spoken delivery.\n   Band 9: speaks fluently with only very occasional, content-related hesitation; fully coherent, well-organised speech.\n   Band 7: speaks at length without noticeable effort; some hesitation or repetition when finding words or structuring ideas, but coherence is maintained throughout.\n   Band 5: keeps going but relies on repetition and self-correction; may lose coherence at times; over-uses some connectives.\n   Band 4 or below: frequent, disruptive hesitation; often gives up mid-sentence; little sense of connected discourse.\n\n2. LEXICAL RESOURCE — Range and precision of vocabulary. Can the speaker discuss a variety of topics, including some less common or idiomatic vocabulary, and paraphrase when they don't know a word rather than falling silent? How noticeable and how disruptive are word-choice errors?\n   Band 9: wide, precise vocabulary used naturally and accurately, including idiomatic language.\n   Band 7: fairly wide vocabulary to discuss topics at length; some inappropriate word choice, but meaning stays clear; some paraphrasing.\n   Band 5: vocabulary is enough to talk about familiar and unfamiliar topics but with limited flexibility; noticeable errors in word choice.\n   Band 4 or below: vocabulary is basic and repetitive; frequent, sometimes meaning-obscuring errors.\n\n3. GRAMMATICAL RANGE AND ACCURACY — Mix of simple and complex sentence structures (conditionals, relative clauses, passives, varied tenses), used with reasonable control. How frequent and how disruptive are grammar errors?\n   Band 9: wide range of structures used naturally and accurately; only occasional, non-systematic slips.\n   Band 7: a mix of simple and complex structures with good control; some errors persist but rarely cause misunderstanding.\n   Band 5: basic sentence forms are generally accurate; complex structures are attempted but often contain errors.\n   Band 4 or below: only very basic sentence forms are used with any real accuracy; attempts at complexity mostly break down.\n\nIMPORTANT CONTEXT FOR SCORING: this transcript comes from a browser speech-recognition tool, not a human transcriber, and from spontaneous spoken (not written) language. Do NOT penalise: missing punctuation or capitalisation, run-on sentences that are just how the transcript was captured, or isolated odd single words that look like a mishearing/misrecognition rather than a genuine language error. DO still judge fluency markers (fillers, repetition, restarts) that are visibly present in the transcript, real grammar patterns, and real vocabulary choices — those are genuine evidence of the speaker's language, not transcription noise.",
+  "criterionLabels": {
+    "fluency": "Fluency & Coherence",
+    "lexical": "Lexical Resource",
+    "grammar": "Grammatical Range & Accuracy"
+  },
+  "_excludedAsDuplicate": "The individual per-test SPEAKING_TEST_N constants (already nested inside tests[])."
+}

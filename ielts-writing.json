@@ -1,0 +1,2043 @@
+{
+  "module": "writing",
+  "testCount": 30,
+  "tests": [
+    {
+      "id": "test-1",
+      "number": 1,
+      "task1": {
+        "id": "t1-line-1",
+        "task": 1,
+        "type": "line",
+        "typeLabel": "Line Graph",
+        "title": "Coffee and Tea Consumption",
+        "prompt": "The graph below shows the average weekly consumption of coffee and tea per person in a European country between 2000 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+        "breakdown": [
+          "Identify the overall trend for each drink — they move in opposite directions",
+          "State where the two lines cross, and roughly when",
+          "Give specific figures for the start, end, and crossover points",
+          "Do not give reasons for the trend — Task 1 only describes, never explains why"
+        ],
+        "chart": {
+          "kind": "line",
+          "unit": "cups per week",
+          "xKey": "year",
+          "series": [
+            {
+              "key": "coffee",
+              "name": "Coffee",
+              "color": "#34d399"
+            },
+            {
+              "key": "tea",
+              "name": "Tea",
+              "color": "#fbbf24"
+            }
+          ],
+          "data": [
+            {
+              "year": 2000,
+              "coffee": 3,
+              "tea": 8
+            },
+            {
+              "year": 2005,
+              "coffee": 4,
+              "tea": 7
+            },
+            {
+              "year": 2010,
+              "coffee": 5,
+              "tea": 6
+            },
+            {
+              "year": 2015,
+              "coffee": 7,
+              "tea": 5
+            },
+            {
+              "year": 2020,
+              "coffee": 9,
+              "tea": 4
+            },
+            {
+              "year": 2024,
+              "coffee": 11,
+              "tea": 3
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-op-1",
+        "task": 2,
+        "type": "opinion",
+        "typeLabel": "Opinion",
+        "title": "Compulsory Community Service",
+        "prompt": "Some people believe that unpaid community service should be a compulsory part of every school's curriculum. To what extent do you agree or disagree?",
+        "breakdown": [
+          "State your position clearly in the introduction",
+          "Keep the same position all the way through — never switch sides",
+          "Develop each reason with at least one specific example",
+          "Acknowledge the opposing view briefly, but don't let it take over your answer"
+        ]
+      }
+    },
+    {
+      "id": "test-2",
+      "number": 2,
+      "task1": {
+        "id": "t1-bar-1",
+        "task": 1,
+        "type": "bar",
+        "typeLabel": "Bar Chart",
+        "title": "Reasons for Working From Home",
+        "prompt": "The bar chart below shows the main reasons employees gave for working from home in four countries, according to a 2023 survey.",
+        "breakdown": [
+          "Identify the single most common reason across all four countries",
+          "Group countries with similar patterns together in your answer",
+          "Report the largest difference between any two countries for one reason, with figures",
+          "Keep it objective — describe the pattern, don't speculate on causes"
+        ],
+        "chart": {
+          "kind": "bar",
+          "unit": "% of respondents",
+          "xKey": "reason",
+          "series": [
+            {
+              "key": "uk",
+              "name": "UK",
+              "color": "#34d399"
+            },
+            {
+              "key": "usa",
+              "name": "USA",
+              "color": "#fbbf24"
+            },
+            {
+              "key": "india",
+              "name": "India",
+              "color": "#60a5fa"
+            },
+            {
+              "key": "australia",
+              "name": "Australia",
+              "color": "#f472b6"
+            }
+          ],
+          "data": [
+            {
+              "reason": "Commute time",
+              "uk": 45,
+              "usa": 38,
+              "india": 30,
+              "australia": 50
+            },
+            {
+              "reason": "Childcare",
+              "uk": 30,
+              "usa": 25,
+              "india": 40,
+              "australia": 20
+            },
+            {
+              "reason": "Cost savings",
+              "uk": 15,
+              "usa": 20,
+              "india": 10,
+              "australia": 18
+            },
+            {
+              "reason": "Productivity",
+              "uk": 10,
+              "usa": 17,
+              "india": 20,
+              "australia": 12
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-disc-1",
+        "task": 2,
+        "type": "discussion",
+        "typeLabel": "Discussion",
+        "title": "Reducing Crime",
+        "prompt": "Some people think that the best way to reduce crime is to give longer prison sentences. Others believe there are more effective ways to reduce crime. Discuss both views and give your own opinion.",
+        "breakdown": [
+          "Give genuinely equal space to both views, even if you favour one",
+          "Use one clear body paragraph per view",
+          "State your own opinion clearly, usually in the conclusion",
+          "Explain why each view makes sense — don't just describe both sides"
+        ]
+      }
+    },
+    {
+      "id": "test-3",
+      "number": 3,
+      "task1": {
+        "id": "t1-pie-1",
+        "task": 1,
+        "type": "pie",
+        "typeLabel": "Pie Chart",
+        "title": "Household Spending, 1995 vs 2025",
+        "prompt": "The two pie charts below show the average household spending in a country in 1995 and 2025.",
+        "breakdown": [
+          "State the single biggest change between the two years first",
+          "Identify which category grew the most and which shrank the most",
+          "Compare at least three categories directly across the two charts",
+          "Double check your reported figures roughly total 100% for each year"
+        ],
+        "chart": {
+          "kind": "pie",
+          "unit": "% of spending",
+          "datasets": [
+            {
+              "label": "1995",
+              "data": [
+                {
+                  "name": "Food",
+                  "value": 35,
+                  "color": "#34d399"
+                },
+                {
+                  "name": "Housing",
+                  "value": 20,
+                  "color": "#fbbf24"
+                },
+                {
+                  "name": "Transport",
+                  "value": 15,
+                  "color": "#60a5fa"
+                },
+                {
+                  "name": "Leisure",
+                  "value": 10,
+                  "color": "#f472b6"
+                },
+                {
+                  "name": "Other",
+                  "value": 20,
+                  "color": "#94a3b8"
+                }
+              ]
+            },
+            {
+              "label": "2025",
+              "data": [
+                {
+                  "name": "Food",
+                  "value": 20,
+                  "color": "#34d399"
+                },
+                {
+                  "name": "Housing",
+                  "value": 32,
+                  "color": "#fbbf24"
+                },
+                {
+                  "name": "Transport",
+                  "value": 12,
+                  "color": "#60a5fa"
+                },
+                {
+                  "name": "Leisure",
+                  "value": 18,
+                  "color": "#f472b6"
+                },
+                {
+                  "name": "Other",
+                  "value": 18,
+                  "color": "#94a3b8"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-adv-1",
+        "task": 2,
+        "type": "advdis",
+        "typeLabel": "Advantages / Disadvantages",
+        "title": "Remote Work",
+        "prompt": "More and more people are choosing to work remotely instead of commuting to an office. What are the advantages and disadvantages of this trend?",
+        "breakdown": [
+          "Cover both advantages AND disadvantages — don't lean entirely to one side",
+          "One body paragraph per side keeps your structure clear",
+          "If asked whether one outweighs the other, answer that directly",
+          "Use specific, concrete examples rather than abstract claims"
+        ]
+      }
+    },
+    {
+      "id": "test-4",
+      "number": 4,
+      "task1": {
+        "id": "t1-table-1",
+        "task": 1,
+        "type": "table",
+        "typeLabel": "Table",
+        "title": "Life Expectancy and Population",
+        "prompt": "The table below shows population and average life expectancy in five countries in 2024.",
+        "breakdown": [
+          "Decide which 2–3 figures are the most striking, not all ten of them",
+          "Look for a relationship between the two columns, if one exists",
+          "Group countries into rough bands — highest, middle, lowest",
+          "A single table has no time trend — describe relationships and comparisons instead"
+        ],
+        "chart": {
+          "kind": "table",
+          "columns": [
+            "Country",
+            "Population (millions)",
+            "Life expectancy (years)"
+          ],
+          "rows": [
+            [
+              "Country A",
+              "25",
+              "82"
+            ],
+            [
+              "Country B",
+              "210",
+              "71"
+            ],
+            [
+              "Country C",
+              "68",
+              "79"
+            ],
+            [
+              "Country D",
+              "8",
+              "84"
+            ],
+            [
+              "Country E",
+              "145",
+              "68"
+            ]
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-prob-1",
+        "task": 2,
+        "type": "probsol",
+        "typeLabel": "Problem / Solution",
+        "title": "Traffic Congestion",
+        "prompt": "In many big cities, traffic congestion has become a serious problem. What are the causes of this problem, and what measures could be taken to solve it?",
+        "breakdown": [
+          "Choose 1–2 causes and develop them fully, rather than listing many briefly",
+          "Match each solution to a cause you raised, where possible",
+          "Keep causes and solutions in separate, clearly organised paragraphs",
+          "Be specific about who should act — governments, individuals, or companies"
+        ]
+      }
+    },
+    {
+      "id": "test-5",
+      "number": 5,
+      "task1": {
+        "id": "t1-process-1",
+        "task": 1,
+        "type": "process",
+        "typeLabel": "Process Diagram",
+        "title": "How Orange Juice Is Produced",
+        "prompt": "The diagram below shows the process by which orange juice is produced and packaged for sale.",
+        "breakdown": [
+          "Identify the clear start and end points of the process",
+          "Use sequencing language — first, next, after this, finally",
+          "Use the passive voice throughout, since a process, not a person, is the focus",
+          "Include every step shown and don't invent steps that aren't there"
+        ],
+        "chart": {
+          "kind": "process",
+          "steps": [
+            "Oranges harvested from the orchard",
+            "Oranges washed and sorted by size",
+            "Oranges squeezed by mechanical press",
+            "Juice pasteurised — heated, then rapidly cooled",
+            "Juice packaged into cartons",
+            "Cartons refrigerated and distributed to shops"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-two-1",
+        "task": 2,
+        "type": "twopart",
+        "typeLabel": "Two-Part Question",
+        "title": "Fear of Change",
+        "prompt": "Some people prefer to spend their lives doing the same things and avoiding change. Others think that change is always a good thing. Why do some people dislike change? Is change always a positive thing?",
+        "breakdown": [
+          "Identify and answer both distinct questions — don't merge them into one",
+          "Give roughly equal attention to each question, usually one per body paragraph",
+          "Make sure your two answers connect logically to each other",
+          "State a clear opinion even within a two-part factual question"
+        ]
+      }
+    },
+    {
+      "id": "test-6",
+      "number": 6,
+      "task1": {
+        "id": "t1-map-1",
+        "task": 1,
+        "type": "map",
+        "typeLabel": "Map",
+        "title": "Town Centre Redevelopment",
+        "prompt": "The maps below show the centre of a small town in 1995 and the same area today.",
+        "breakdown": [
+          "Describe changes, not just what's present in each map separately",
+          "Use location language — opposite, adjacent to, in the north of",
+          "Note anything that stayed the same, not only what changed",
+          "Group your changes logically — new buildings, then green space, then infrastructure"
+        ],
+        "chart": {
+          "kind": "map",
+          "before": "1995",
+          "after": "Today",
+          "changes": [
+            "Old cinema replaced by a shopping mall",
+            "Car park converted into a public park",
+            "New road bridge added over the river",
+            "Residential area expanded to the north",
+            "Original town hall preserved unchanged"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-op-2",
+        "task": 2,
+        "type": "opinion",
+        "typeLabel": "Opinion",
+        "title": "Punishing Teenage Crime",
+        "prompt": "In many countries, the amount of crime committed by teenagers is increasing. Some people believe that harsher punishment is the only solution. To what extent do you agree or disagree?",
+        "breakdown": [
+          "State your position clearly in the introduction",
+          "Keep the same position all the way through — never switch sides",
+          "Develop each reason with at least one specific example",
+          "Acknowledge the opposing view briefly, but don't let it take over your answer"
+        ]
+      }
+    },
+    {
+      "id": "test-7",
+      "number": 7,
+      "task1": {
+        "id": "t1-line-2",
+        "task": 1,
+        "type": "line",
+        "typeLabel": "Line Graph",
+        "title": "Renewable Electricity by Country",
+        "prompt": "The chart below shows the percentage of electricity generated from renewable sources in three countries between 2005 and 2025.",
+        "breakdown": [
+          "Write an overview naming the country with the highest and the fastest growth",
+          "Compare the three countries directly rather than describing each in isolation",
+          "Note any period of particularly fast or slow change for any country",
+          "Use a range of comparison language — higher than, overtook, the gap narrowed"
+        ],
+        "chart": {
+          "kind": "line",
+          "unit": "% of electricity",
+          "xKey": "year",
+          "series": [
+            {
+              "key": "countryA",
+              "name": "Country A",
+              "color": "#34d399"
+            },
+            {
+              "key": "countryB",
+              "name": "Country B",
+              "color": "#fbbf24"
+            },
+            {
+              "key": "countryC",
+              "name": "Country C",
+              "color": "#60a5fa"
+            }
+          ],
+          "data": [
+            {
+              "year": 2005,
+              "countryA": 20,
+              "countryB": 5,
+              "countryC": 45
+            },
+            {
+              "year": 2010,
+              "countryA": 35,
+              "countryB": 8,
+              "countryC": 48
+            },
+            {
+              "year": 2015,
+              "countryA": 50,
+              "countryB": 12,
+              "countryC": 52
+            },
+            {
+              "year": 2020,
+              "countryA": 65,
+              "countryB": 18,
+              "countryC": 58
+            },
+            {
+              "year": 2025,
+              "countryA": 80,
+              "countryB": 25,
+              "countryC": 65
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-disc-2",
+        "task": 2,
+        "type": "discussion",
+        "typeLabel": "Discussion",
+        "title": "Learning a Foreign Language Early",
+        "prompt": "Some people believe that children should begin learning a foreign language as soon as they start school, while others think children should focus on their first language first. Discuss both views and give your own opinion.",
+        "breakdown": [
+          "Give genuinely equal space to both views, even if you favour one",
+          "Use one clear body paragraph per view",
+          "State your own opinion clearly, usually in the conclusion",
+          "Explain why each view makes sense — don't just describe both sides"
+        ]
+      }
+    },
+    {
+      "id": "test-8",
+      "number": 8,
+      "task1": {
+        "id": "t1-bar-2",
+        "task": 1,
+        "type": "bar",
+        "typeLabel": "Bar Chart",
+        "title": "Household Waste Recycled by Material",
+        "prompt": "The chart below shows the percentage of household waste that was recycled, by material type, in a city in 2010 and 2024.",
+        "breakdown": [
+          "Write an overview of the general change across all materials",
+          "Identify which material improved the most and which improved the least",
+          "Compare 2010 to 2024 for at least three materials, using figures",
+          "Select the most significant figures — don't just list every single number"
+        ],
+        "chart": {
+          "kind": "bar",
+          "unit": "% recycled",
+          "xKey": "material",
+          "series": [
+            {
+              "key": "y2010",
+              "name": "2010",
+              "color": "#64748b"
+            },
+            {
+              "key": "y2024",
+              "name": "2024",
+              "color": "#34d399"
+            }
+          ],
+          "data": [
+            {
+              "material": "Paper",
+              "y2010": 55,
+              "y2024": 78
+            },
+            {
+              "material": "Glass",
+              "y2010": 60,
+              "y2024": 82
+            },
+            {
+              "material": "Plastic",
+              "y2010": 20,
+              "y2024": 55
+            },
+            {
+              "material": "Metal",
+              "y2010": 45,
+              "y2024": 70
+            },
+            {
+              "material": "Organic",
+              "y2010": 10,
+              "y2024": 40
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-adv-2",
+        "task": 2,
+        "type": "advdis",
+        "typeLabel": "Advantages / Disadvantages",
+        "title": "Online Shopping",
+        "prompt": "An increasing number of people are choosing to buy goods online rather than in physical shops. What are the advantages and disadvantages of this development?",
+        "breakdown": [
+          "Cover both advantages AND disadvantages — don't lean entirely to one side",
+          "One body paragraph per side keeps your structure clear",
+          "If asked whether one outweighs the other, answer that directly",
+          "Use specific, concrete examples rather than abstract claims"
+        ]
+      }
+    },
+    {
+      "id": "test-9",
+      "number": 9,
+      "task1": {
+        "id": "t1-pie-2",
+        "task": 1,
+        "type": "pie",
+        "typeLabel": "Pie Chart",
+        "title": "University Degrees Awarded",
+        "prompt": "The chart below shows the proportion of university degrees awarded in four subject areas in one country in 2024.",
+        "breakdown": [
+          "Identify the largest and smallest segments first",
+          "Group similarly-sized segments together where that's useful",
+          "Use approximate proportions (just over a third, roughly a fifth) not only raw numbers",
+          "A single pie chart needs no time-trend overview — focus on comparison instead"
+        ],
+        "chart": {
+          "kind": "pie",
+          "unit": "% of degrees",
+          "datasets": [
+            {
+              "label": "2024",
+              "data": [
+                {
+                  "name": "STEM",
+                  "value": 38,
+                  "color": "#34d399"
+                },
+                {
+                  "name": "Business",
+                  "value": 24,
+                  "color": "#fbbf24"
+                },
+                {
+                  "name": "Arts & Humanities",
+                  "value": 18,
+                  "color": "#60a5fa"
+                },
+                {
+                  "name": "Social Sciences",
+                  "value": 20,
+                  "color": "#f472b6"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-prob-2",
+        "task": 2,
+        "type": "probsol",
+        "typeLabel": "Problem / Solution",
+        "title": "Childhood Obesity",
+        "prompt": "Obesity rates among children are rising in many countries. What are the causes of this problem, and what solutions can be suggested?",
+        "breakdown": [
+          "Choose 1–2 causes and develop them fully, rather than listing many briefly",
+          "Match each solution to a cause you raised, where possible",
+          "Keep causes and solutions in separate, clearly organised paragraphs",
+          "Be specific about who should act — governments, individuals, or companies"
+        ]
+      }
+    },
+    {
+      "id": "test-10",
+      "number": 10,
+      "task1": {
+        "id": "t1-table-2",
+        "task": 1,
+        "type": "table",
+        "typeLabel": "Table",
+        "title": "Public Transport Usage by City",
+        "prompt": "The table below shows the percentage of commuters using public transport in four cities in 2000, 2012 and 2024.",
+        "breakdown": [
+          "This table does show a trend over time — treat it like a line graph in words",
+          "Identify which city changed the most and which changed the least",
+          "Note any city that went against the general direction of change",
+          "Give an overview sentence before diving into individual figures"
+        ],
+        "chart": {
+          "kind": "table",
+          "columns": [
+            "City",
+            "2000",
+            "2012",
+            "2024"
+          ],
+          "rows": [
+            [
+              "City A",
+              "25%",
+              "38%",
+              "52%"
+            ],
+            [
+              "City B",
+              "60%",
+              "62%",
+              "65%"
+            ],
+            [
+              "City C",
+              "10%",
+              "22%",
+              "40%"
+            ],
+            [
+              "City D",
+              "45%",
+              "40%",
+              "33%"
+            ]
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-two-2",
+        "task": 2,
+        "type": "twopart",
+        "typeLabel": "Two-Part Question",
+        "title": "Adults Living With Parents",
+        "prompt": "In some countries, young people are choosing to live with their parents for longer before moving out. Why is this happening? Is this a positive or negative development?",
+        "breakdown": [
+          "Identify and answer both distinct questions — don't merge them into one",
+          "Give roughly equal attention to each question, usually one per body paragraph",
+          "Make sure your two answers connect logically to each other",
+          "State a clear opinion even within a two-part factual question"
+        ]
+      }
+    },
+    {
+      "id": "test-11",
+      "number": 11,
+      "task1": {
+        "id": "t1-process-2",
+        "task": 1,
+        "type": "process",
+        "typeLabel": "Process Diagram",
+        "title": "Recycling Process for Plastic Bottles",
+        "prompt": "The diagram below shows how plastic bottles are recycled.",
+        "breakdown": [
+          "This is a cyclical process — decide where you'll treat as the 'start'",
+          "Group steps into clear stages: collection, processing, output",
+          "Use a mix of sequencing words, not just 'then' for every step",
+          "State the total number of stages in your overview sentence"
+        ],
+        "chart": {
+          "kind": "process",
+          "steps": [
+            "Bottles collected from household recycling bins",
+            "Bottles transported to sorting facility",
+            "Bottles sorted by plastic type and colour",
+            "Bottles shredded into small flakes",
+            "Flakes washed and melted",
+            "Melted plastic formed into pellets for reuse"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-op-3",
+        "task": 2,
+        "type": "opinion",
+        "typeLabel": "Opinion",
+        "title": "Social Media's Impact",
+        "prompt": "Many people believe that social media has done more harm than good to society. To what extent do you agree or disagree?",
+        "breakdown": [
+          "State your position clearly in the introduction",
+          "Keep the same position all the way through — never switch sides",
+          "Develop each reason with at least one specific example",
+          "Acknowledge the opposing view briefly, but don't let it take over your answer"
+        ]
+      }
+    },
+    {
+      "id": "test-12",
+      "number": 12,
+      "task1": {
+        "id": "t1-map-2",
+        "task": 1,
+        "type": "map",
+        "typeLabel": "Map",
+        "title": "Proposed Changes to a University Campus",
+        "prompt": "The maps below show a university campus now and proposed changes for 2030.",
+        "breakdown": [
+          "This is a future plan, not a past change — use 'will be' language throughout",
+          "Describe location precisely relative to existing landmarks",
+          "Separate additions, removals, and relocations clearly in your answer",
+          "Give an overview of the general direction of change"
+        ],
+        "chart": {
+          "kind": "map",
+          "before": "Now",
+          "after": "Proposed 2030",
+          "changes": [
+            "New library to be built beside the existing science block",
+            "Old sports hall to be demolished",
+            "New student accommodation on the site of the car park",
+            "Car park to be relocated to the east edge of campus",
+            "A new pedestrian-only plaza in the centre of campus"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-disc-3",
+        "task": 2,
+        "type": "discussion",
+        "typeLabel": "Discussion",
+        "title": "Solving Unemployment",
+        "prompt": "Some people think that unemployment is best solved by creating more jobs, while others believe better education and training is a more effective solution. Discuss both views and give your own opinion.",
+        "breakdown": [
+          "Give genuinely equal space to both views, even if you favour one",
+          "Use one clear body paragraph per view",
+          "State your own opinion clearly, usually in the conclusion",
+          "Explain why each view makes sense — don't just describe both sides"
+        ]
+      }
+    },
+    {
+      "id": "test-13",
+      "number": 13,
+      "task1": {
+        "id": "t1-line-3",
+        "task": 1,
+        "type": "line",
+        "typeLabel": "Line Graph",
+        "title": "Smartphone Ownership by Age Group",
+        "prompt": "The graph below shows the percentage of people in three age groups who owned a smartphone between 2010 and 2025.",
+        "breakdown": [
+          "Write an overview identifying which age group grew the fastest",
+          "Note that all three groups converge toward high ownership by the end",
+          "Compare the starting gap in 2010 to the ending gap in 2025",
+          "Use a range of comparatives — higher than, overtook, the gap narrowed"
+        ],
+        "chart": {
+          "kind": "line",
+          "unit": "% owning a smartphone",
+          "xKey": "year",
+          "series": [
+            {
+              "key": "teens",
+              "name": "13–19 years",
+              "color": "#34d399"
+            },
+            {
+              "key": "adults",
+              "name": "20–59 years",
+              "color": "#fbbf24"
+            },
+            {
+              "key": "seniors",
+              "name": "60+ years",
+              "color": "#60a5fa"
+            }
+          ],
+          "data": [
+            {
+              "year": 2010,
+              "teens": 15,
+              "adults": 10,
+              "seniors": 2
+            },
+            {
+              "year": 2013,
+              "teens": 45,
+              "adults": 35,
+              "seniors": 8
+            },
+            {
+              "year": 2016,
+              "teens": 70,
+              "adults": 60,
+              "seniors": 18
+            },
+            {
+              "year": 2019,
+              "teens": 85,
+              "adults": 78,
+              "seniors": 32
+            },
+            {
+              "year": 2022,
+              "teens": 92,
+              "adults": 88,
+              "seniors": 50
+            },
+            {
+              "year": 2025,
+              "teens": 95,
+              "adults": 93,
+              "seniors": 68
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-adv-3",
+        "task": 2,
+        "type": "advdis",
+        "typeLabel": "Advantages / Disadvantages",
+        "title": "Fully Online Degrees",
+        "prompt": "Some universities now offer degree courses entirely online instead of in person. What are the advantages and disadvantages of this approach to higher education?",
+        "breakdown": [
+          "Cover both advantages AND disadvantages — don't lean entirely to one side",
+          "One body paragraph per side keeps your structure clear",
+          "If asked whether one outweighs the other, answer that directly",
+          "Use specific, concrete examples rather than abstract claims"
+        ]
+      }
+    },
+    {
+      "id": "test-14",
+      "number": 14,
+      "task1": {
+        "id": "t1-bar-3",
+        "task": 1,
+        "type": "bar",
+        "typeLabel": "Bar Chart",
+        "title": "Average Daily Screen Time by Device",
+        "prompt": "The chart below shows the average time people spent on different devices per day in 2015 and in 2024.",
+        "breakdown": [
+          "Write an overview of which devices gained screen time and which lost it",
+          "Compare 2015 to 2024 for at least three devices, using figures",
+          "Identify the device with the single biggest change",
+          "Use accurate comparative structures — rose from X to Y hours"
+        ],
+        "chart": {
+          "kind": "bar",
+          "unit": "hours per day",
+          "xKey": "device",
+          "series": [
+            {
+              "key": "y2015",
+              "name": "2015",
+              "color": "#64748b"
+            },
+            {
+              "key": "y2024",
+              "name": "2024",
+              "color": "#34d399"
+            }
+          ],
+          "data": [
+            {
+              "device": "Smartphone",
+              "y2015": 1.5,
+              "y2024": 3.5
+            },
+            {
+              "device": "Laptop",
+              "y2015": 2,
+              "y2024": 2.5
+            },
+            {
+              "device": "TV",
+              "y2015": 2.8,
+              "y2024": 1.8
+            },
+            {
+              "device": "Tablet",
+              "y2015": 1,
+              "y2024": 1.5
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-prob-3",
+        "task": 2,
+        "type": "probsol",
+        "typeLabel": "Problem / Solution",
+        "title": "Graduate Unemployment",
+        "prompt": "Many young people today struggle to find stable, well-paid jobs after graduating from university. What are the reasons for this, and what could be done to address it?",
+        "breakdown": [
+          "Choose 1–2 causes and develop them fully, rather than listing many briefly",
+          "Match each solution to a cause you raised, where possible",
+          "Keep causes and solutions in separate, clearly organised paragraphs",
+          "Be specific about who should act — governments, individuals, or companies"
+        ]
+      }
+    },
+    {
+      "id": "test-15",
+      "number": 15,
+      "task1": {
+        "id": "t1-pie-3",
+        "task": 1,
+        "type": "pie",
+        "typeLabel": "Pie Chart",
+        "title": "Household Energy Consumption by Use",
+        "prompt": "The chart below shows the breakdown of household energy consumption by use in a typical home in 2024.",
+        "breakdown": [
+          "Identify the largest and smallest categories of energy use",
+          "Group smaller categories together where that simplifies your answer",
+          "Use proportions (nearly half, under a tenth) alongside the percentages",
+          "A single pie chart needs no time-trend overview — focus on the breakdown itself"
+        ],
+        "chart": {
+          "kind": "pie",
+          "unit": "% of energy use",
+          "datasets": [
+            {
+              "label": "2024",
+              "data": [
+                {
+                  "name": "Heating",
+                  "value": 42,
+                  "color": "#34d399"
+                },
+                {
+                  "name": "Water heating",
+                  "value": 18,
+                  "color": "#fbbf24"
+                },
+                {
+                  "name": "Appliances",
+                  "value": 20,
+                  "color": "#60a5fa"
+                },
+                {
+                  "name": "Electronics",
+                  "value": 12,
+                  "color": "#f472b6"
+                },
+                {
+                  "name": "Lighting",
+                  "value": 8,
+                  "color": "#94a3b8"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-two-3",
+        "task": 2,
+        "type": "twopart",
+        "typeLabel": "Two-Part Question",
+        "title": "Hard Work vs Luck",
+        "prompt": "Many people believe that success in life comes from hard work, while others believe it depends more on luck and circumstances beyond a person's control. What do you think leads to success, and why?",
+        "breakdown": [
+          "Identify and answer both distinct questions — don't merge them into one",
+          "Give roughly equal attention to each question, usually one per body paragraph",
+          "Make sure your two answers connect logically to each other",
+          "State a clear opinion even within a two-part factual question"
+        ]
+      }
+    },
+    {
+      "id": "test-16",
+      "number": 16,
+      "task1": {
+        "id": "t1-table-3",
+        "task": 1,
+        "type": "table",
+        "typeLabel": "Table",
+        "title": "Internet Access and Average Income",
+        "prompt": "The table below shows the percentage of internet access and average annual income in six countries in 2024.",
+        "breakdown": [
+          "Look for a relationship between internet access and income across the six countries",
+          "Identify the country with the highest and lowest values in each column",
+          "Group countries into rough high / middle / low bands for clarity",
+          "State the relationship you notice, if any, as part of your overview"
+        ],
+        "chart": {
+          "kind": "table",
+          "columns": [
+            "Country",
+            "Internet access (%)",
+            "Average annual income (USD)"
+          ],
+          "rows": [
+            [
+              "Country A",
+              "95%",
+              "$52,000"
+            ],
+            [
+              "Country B",
+              "60%",
+              "$18,000"
+            ],
+            [
+              "Country C",
+              "88%",
+              "$41,000"
+            ],
+            [
+              "Country D",
+              "35%",
+              "$9,000"
+            ],
+            [
+              "Country E",
+              "78%",
+              "$28,000"
+            ],
+            [
+              "Country F",
+              "20%",
+              "$5,000"
+            ]
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-op-4",
+        "task": 2,
+        "type": "opinion",
+        "typeLabel": "Opinion",
+        "title": "Public Transport Over Roads",
+        "prompt": "Some people think that governments should invest more money in public transport rather than building new roads. To what extent do you agree or disagree?",
+        "breakdown": [
+          "State your position clearly in the introduction",
+          "Keep the same position all the way through — never switch sides",
+          "Develop each reason with at least one specific example",
+          "Acknowledge the opposing view briefly, but don't let it take over your answer"
+        ]
+      }
+    },
+    {
+      "id": "test-17",
+      "number": 17,
+      "task1": {
+        "id": "t1-process-3",
+        "task": 1,
+        "type": "process",
+        "typeLabel": "Process Diagram",
+        "title": "How Bread Is Made",
+        "prompt": "The diagram below shows the process by which bread is made in a commercial bakery.",
+        "breakdown": [
+          "Identify the clear start and end points of the process",
+          "Use sequencing language throughout — first, once this is done, finally",
+          "Use the passive voice, since the process is the focus, not the baker",
+          "Don't omit or reorder any of the steps shown"
+        ],
+        "chart": {
+          "kind": "process",
+          "steps": [
+            "Flour, water, yeast and salt mixed into dough",
+            "Dough kneaded to develop gluten",
+            "Dough left to rise in a warm place (proofing)",
+            "Dough shaped into loaves",
+            "Loaves baked in a hot oven",
+            "Bread cooled before packaging"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-disc-4",
+        "task": 2,
+        "type": "discussion",
+        "typeLabel": "Discussion",
+        "title": "Free Healthcare",
+        "prompt": "Some people believe that the government should provide free healthcare for everyone, while others think individuals should pay for their own healthcare. Discuss both views and give your own opinion.",
+        "breakdown": [
+          "Give genuinely equal space to both views, even if you favour one",
+          "Use one clear body paragraph per view",
+          "State your own opinion clearly, usually in the conclusion",
+          "Explain why each view makes sense — don't just describe both sides"
+        ]
+      }
+    },
+    {
+      "id": "test-18",
+      "number": 18,
+      "task1": {
+        "id": "t1-map-3",
+        "task": 1,
+        "type": "map",
+        "typeLabel": "Map",
+        "title": "Coastal Harbour Redevelopment",
+        "prompt": "The maps below show a coastal harbour area in 1980 and the same area today.",
+        "breakdown": [
+          "Describe changes between the two periods, not just what each map shows separately",
+          "Use location language — along, in place of, at the edge of",
+          "Note what was retained as well as what changed",
+          "Group your changes logically — new buildings, then leisure space, then infrastructure"
+        ],
+        "chart": {
+          "kind": "map",
+          "before": "1980",
+          "after": "Today",
+          "changes": [
+            "Old warehouses replaced by apartment blocks",
+            "New marina built for private boats",
+            "Pedestrian promenade added along the waterfront",
+            "Working fishing dock retained in its original location",
+            "Car park reduced in size to make room for housing"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-adv-4",
+        "task": 2,
+        "type": "advdis",
+        "typeLabel": "Advantages / Disadvantages",
+        "title": "Automation and AI at Work",
+        "prompt": "Many countries are investing heavily in automation and artificial intelligence in the workplace. What are the advantages and disadvantages of this trend?",
+        "breakdown": [
+          "Cover both advantages AND disadvantages — don't lean entirely to one side",
+          "One body paragraph per side keeps your structure clear",
+          "If asked whether one outweighs the other, answer that directly",
+          "Use specific, concrete examples rather than abstract claims"
+        ]
+      }
+    },
+    {
+      "id": "test-19",
+      "number": 19,
+      "task1": {
+        "id": "t1-line-4",
+        "task": 1,
+        "type": "line",
+        "typeLabel": "Line Graph",
+        "title": "Newspaper and Online News Readership",
+        "prompt": "The graph below shows the percentage of adults who read news via print newspapers and via online sources in one country between 2005 and 2025.",
+        "breakdown": [
+          "State clearly which format was more popular at the start, and which at the end",
+          "Identify approximately when the two lines crossed",
+          "Give specific figures for the beginning, the crossover, and the end points",
+          "Do not speculate about why reading habits changed — describe only"
+        ],
+        "chart": {
+          "kind": "line",
+          "unit": "% of adults",
+          "xKey": "year",
+          "series": [
+            {
+              "key": "newspaper",
+              "name": "Print newspaper",
+              "color": "#34d399"
+            },
+            {
+              "key": "online",
+              "name": "Online",
+              "color": "#fbbf24"
+            }
+          ],
+          "data": [
+            {
+              "year": 2005,
+              "newspaper": 65,
+              "online": 10
+            },
+            {
+              "year": 2009,
+              "newspaper": 55,
+              "online": 22
+            },
+            {
+              "year": 2013,
+              "newspaper": 42,
+              "online": 38
+            },
+            {
+              "year": 2017,
+              "newspaper": 28,
+              "online": 55
+            },
+            {
+              "year": 2021,
+              "newspaper": 18,
+              "online": 70
+            },
+            {
+              "year": 2025,
+              "newspaper": 10,
+              "online": 85
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-prob-4",
+        "task": 2,
+        "type": "probsol",
+        "typeLabel": "Problem / Solution",
+        "title": "Air Pollution",
+        "prompt": "Air pollution has become a major problem in many large cities around the world. What are the causes of this, and what actions can be taken to reduce it?",
+        "breakdown": [
+          "Choose 1–2 causes and develop them fully, rather than listing many briefly",
+          "Match each solution to a cause you raised, where possible",
+          "Keep causes and solutions in separate, clearly organised paragraphs",
+          "Be specific about who should act — governments, individuals, or companies"
+        ]
+      }
+    },
+    {
+      "id": "test-20",
+      "number": 20,
+      "task1": {
+        "id": "t1-bar-4",
+        "task": 1,
+        "type": "bar",
+        "typeLabel": "Bar Chart",
+        "title": "Main Sources of Protein Consumption",
+        "prompt": "The bar chart below shows the main sources of protein in the average diet in four countries.",
+        "breakdown": [
+          "Identify the single most common protein source across all four countries",
+          "Group countries with a similar protein pattern together in your answer",
+          "State the largest difference between any two countries for one source, with figures",
+          "Describe the data only — don't explain the cultural or economic reasons behind it"
+        ],
+        "chart": {
+          "kind": "bar",
+          "unit": "% of protein intake",
+          "xKey": "source",
+          "series": [
+            {
+              "key": "countryA",
+              "name": "Country A",
+              "color": "#34d399"
+            },
+            {
+              "key": "countryB",
+              "name": "Country B",
+              "color": "#fbbf24"
+            },
+            {
+              "key": "countryC",
+              "name": "Country C",
+              "color": "#60a5fa"
+            },
+            {
+              "key": "countryD",
+              "name": "Country D",
+              "color": "#f472b6"
+            }
+          ],
+          "data": [
+            {
+              "source": "Meat",
+              "countryA": 55,
+              "countryB": 25,
+              "countryC": 15,
+              "countryD": 45
+            },
+            {
+              "source": "Fish",
+              "countryA": 10,
+              "countryB": 40,
+              "countryC": 10,
+              "countryD": 12
+            },
+            {
+              "source": "Plant-based",
+              "countryA": 15,
+              "countryB": 20,
+              "countryC": 55,
+              "countryD": 18
+            },
+            {
+              "source": "Dairy",
+              "countryA": 20,
+              "countryB": 15,
+              "countryC": 20,
+              "countryD": 25
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-two-4",
+        "task": 2,
+        "type": "twopart",
+        "typeLabel": "Two-Part Question",
+        "title": "Reduced Working Hours",
+        "prompt": "Some people think that governments should reduce working hours for all employees. What might be the reasons for this? Do you think this would be a positive or negative change?",
+        "breakdown": [
+          "Identify and answer both distinct questions — don't merge them into one",
+          "Give roughly equal attention to each question, usually one per body paragraph",
+          "Make sure your two answers connect logically to each other",
+          "State a clear opinion even within a two-part factual question"
+        ]
+      }
+    },
+    {
+      "id": "test-21",
+      "number": 21,
+      "task1": {
+        "id": "t1-pie-4",
+        "task": 1,
+        "type": "pie",
+        "typeLabel": "Pie Chart",
+        "title": "How College Students Spend a Weekday",
+        "prompt": "The chart below shows how college students spend their time on an average weekday.",
+        "breakdown": [
+          "Identify the single largest use of time in the day",
+          "Group related categories sensibly in your description",
+          "Use fractions or proportions naturally — a third of the day, one in five hours",
+          "Keep the description purely factual, without judging how time is spent"
+        ],
+        "chart": {
+          "kind": "pie",
+          "unit": "% of the day",
+          "datasets": [
+            {
+              "label": "Weekday",
+              "data": [
+                {
+                  "name": "Sleep",
+                  "value": 33,
+                  "color": "#34d399"
+                },
+                {
+                  "name": "Classes & study",
+                  "value": 25,
+                  "color": "#fbbf24"
+                },
+                {
+                  "name": "Leisure & socialising",
+                  "value": 20,
+                  "color": "#60a5fa"
+                },
+                {
+                  "name": "Part-time work",
+                  "value": 12,
+                  "color": "#f472b6"
+                },
+                {
+                  "name": "Commuting",
+                  "value": 10,
+                  "color": "#94a3b8"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-op-5",
+        "task": 2,
+        "type": "opinion",
+        "typeLabel": "Opinion",
+        "title": "Celebrities as Role Models",
+        "prompt": "Some people believe that celebrities have a responsibility to be positive role models for their fans. To what extent do you agree or disagree?",
+        "breakdown": [
+          "State your position clearly in the introduction",
+          "Keep the same position all the way through — never switch sides",
+          "Develop each reason with at least one specific example",
+          "Acknowledge the opposing view briefly, but don't let it take over your answer"
+        ]
+      }
+    },
+    {
+      "id": "test-22",
+      "number": 22,
+      "task1": {
+        "id": "t1-table-4",
+        "task": 1,
+        "type": "table",
+        "typeLabel": "Table",
+        "title": "Tourist Arrivals by Country",
+        "prompt": "The table below shows the number of tourist arrivals, in millions, in four countries in 2015, 2020 and 2024.",
+        "breakdown": [
+          "This table shows change over time — treat it like a line graph in words",
+          "Note the fall in 2020 and whether each country recovered by 2024",
+          "Identify which country had the largest and smallest overall change",
+          "Give an overview sentence before diving into individual country figures"
+        ],
+        "chart": {
+          "kind": "table",
+          "columns": [
+            "Country",
+            "2015",
+            "2020",
+            "2024"
+          ],
+          "rows": [
+            [
+              "Country A",
+              "40m",
+              "8m",
+              "48m"
+            ],
+            [
+              "Country B",
+              "25m",
+              "5m",
+              "30m"
+            ],
+            [
+              "Country C",
+              "60m",
+              "12m",
+              "70m"
+            ],
+            [
+              "Country D",
+              "15m",
+              "3m",
+              "20m"
+            ]
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-disc-5",
+        "task": 2,
+        "type": "discussion",
+        "typeLabel": "Discussion",
+        "title": "Funding the Arts",
+        "prompt": "Some people think that governments should fund the arts, such as music and theatre, while others believe this money should be spent on other public services. Discuss both views and give your own opinion.",
+        "breakdown": [
+          "Give genuinely equal space to both views, even if you favour one",
+          "Use one clear body paragraph per view",
+          "State your own opinion clearly, usually in the conclusion",
+          "Explain why each view makes sense — don't just describe both sides"
+        ]
+      }
+    },
+    {
+      "id": "test-23",
+      "number": 23,
+      "task1": {
+        "id": "t1-process-4",
+        "task": 1,
+        "type": "process",
+        "typeLabel": "Process Diagram",
+        "title": "The Water Treatment Process",
+        "prompt": "The diagram below shows how water is treated before it is supplied to homes.",
+        "breakdown": [
+          "Identify the start point (raw water source) and end point (distribution)",
+          "Group the steps into clear stages — collection, treatment, distribution",
+          "Use a range of sequencing language, not only 'then' every time",
+          "State the total number of stages in your overview sentence"
+        ],
+        "chart": {
+          "kind": "process",
+          "steps": [
+            "Raw water collected from a river or reservoir",
+            "Water passed through screens to remove debris",
+            "Chemicals added to remove impurities (coagulation)",
+            "Water filtered through sand and gravel layers",
+            "Water disinfected with chlorine",
+            "Treated water stored and distributed to homes"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-adv-5",
+        "task": 2,
+        "type": "advdis",
+        "typeLabel": "Advantages / Disadvantages",
+        "title": "Growth in Tourism",
+        "prompt": "Many countries are seeing a significant rise in tourism. What are the advantages and disadvantages of this growth in the tourism industry?",
+        "breakdown": [
+          "Cover both advantages AND disadvantages — don't lean entirely to one side",
+          "One body paragraph per side keeps your structure clear",
+          "If asked whether one outweighs the other, answer that directly",
+          "Use specific, concrete examples rather than abstract claims"
+        ]
+      }
+    },
+    {
+      "id": "test-24",
+      "number": 24,
+      "task1": {
+        "id": "t1-map-4",
+        "task": 1,
+        "type": "map",
+        "typeLabel": "Map",
+        "title": "Village Changes Over 30 Years",
+        "prompt": "The maps below show a village in 1994 and the same village in 2024.",
+        "breakdown": [
+          "Describe what changed and, importantly, what stayed the same",
+          "Use precise location language relative to existing landmarks",
+          "Group changes logically rather than listing them in a random order",
+          "Give an overview sentence about the general direction of development"
+        ],
+        "chart": {
+          "kind": "map",
+          "before": "1994",
+          "after": "2024",
+          "changes": [
+            "Farmland converted into a new housing estate",
+            "New primary school built at the edge of the village",
+            "Old railway line converted into a cycle path",
+            "Village pond filled in and replaced with a car park",
+            "Original church preserved unchanged"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-prob-5",
+        "task": 2,
+        "type": "probsol",
+        "typeLabel": "Problem / Solution",
+        "title": "The Wealth Gap",
+        "prompt": "In many countries, the gap between the rich and the poor continues to widen. What are the causes of this problem, and what steps can be taken to address it?",
+        "breakdown": [
+          "Choose 1–2 causes and develop them fully, rather than listing many briefly",
+          "Match each solution to a cause you raised, where possible",
+          "Keep causes and solutions in separate, clearly organised paragraphs",
+          "Be specific about who should act — governments, individuals, or companies"
+        ]
+      }
+    },
+    {
+      "id": "test-25",
+      "number": 25,
+      "task1": {
+        "id": "t1-line-5",
+        "task": 1,
+        "type": "line",
+        "typeLabel": "Line Graph",
+        "title": "Average House Prices in Three Cities",
+        "prompt": "The graph below shows average house prices, in thousands of dollars, in three cities between 2000 and 2024.",
+        "breakdown": [
+          "Identify which city had the highest prices throughout, and which grew the most",
+          "Compare the three cities at more than one point in time, not just the end",
+          "Note any period where growth clearly accelerated or slowed for any city",
+          "Use precise figures rather than vague phrases like 'a lot more'"
+        ],
+        "chart": {
+          "kind": "line",
+          "unit": "$000s",
+          "xKey": "year",
+          "series": [
+            {
+              "key": "cityA",
+              "name": "City A",
+              "color": "#34d399"
+            },
+            {
+              "key": "cityB",
+              "name": "City B",
+              "color": "#fbbf24"
+            },
+            {
+              "key": "cityC",
+              "name": "City C",
+              "color": "#60a5fa"
+            }
+          ],
+          "data": [
+            {
+              "year": 2000,
+              "cityA": 120,
+              "cityB": 90,
+              "cityC": 150
+            },
+            {
+              "year": 2006,
+              "cityA": 180,
+              "cityB": 130,
+              "cityC": 240
+            },
+            {
+              "year": 2012,
+              "cityA": 210,
+              "cityB": 150,
+              "cityC": 260
+            },
+            {
+              "year": 2018,
+              "cityA": 320,
+              "cityB": 210,
+              "cityC": 340
+            },
+            {
+              "year": 2024,
+              "cityA": 480,
+              "cityB": 290,
+              "cityC": 410
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-two-5",
+        "task": 2,
+        "type": "twopart",
+        "typeLabel": "Two-Part Question",
+        "title": "Increasing Life Expectancy",
+        "prompt": "In many countries, people are living longer than in the past. Why is this happening? What problems might this cause for society?",
+        "breakdown": [
+          "Identify and answer both distinct questions — don't merge them into one",
+          "Give roughly equal attention to each question, usually one per body paragraph",
+          "Make sure your two answers connect logically to each other",
+          "State a clear opinion even within a two-part factual question"
+        ]
+      }
+    },
+    {
+      "id": "test-26",
+      "number": 26,
+      "task1": {
+        "id": "t1-bar-5",
+        "task": 1,
+        "type": "bar",
+        "typeLabel": "Bar Chart",
+        "title": "Government Education Spending",
+        "prompt": "The chart below shows government spending on education as a percentage of the national budget in five countries in 2000 and 2024.",
+        "breakdown": [
+          "Write an overview of the general direction of change across countries",
+          "Identify which country increased spending the most and which decreased",
+          "Compare at least three countries directly, using figures",
+          "Select the most notable comparisons rather than listing every country equally"
+        ],
+        "chart": {
+          "kind": "bar",
+          "unit": "% of national budget",
+          "xKey": "country",
+          "series": [
+            {
+              "key": "y2000",
+              "name": "2000",
+              "color": "#64748b"
+            },
+            {
+              "key": "y2024",
+              "name": "2024",
+              "color": "#34d399"
+            }
+          ],
+          "data": [
+            {
+              "country": "Country A",
+              "y2000": 12,
+              "y2024": 16
+            },
+            {
+              "country": "Country B",
+              "y2000": 18,
+              "y2024": 17
+            },
+            {
+              "country": "Country C",
+              "y2000": 9,
+              "y2024": 14
+            },
+            {
+              "country": "Country D",
+              "y2000": 15,
+              "y2024": 15
+            },
+            {
+              "country": "Country E",
+              "y2000": 20,
+              "y2024": 25
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-op-6",
+        "task": 2,
+        "type": "opinion",
+        "typeLabel": "Opinion",
+        "title": "Keeping Animals in Zoos",
+        "prompt": "Some people believe that keeping animals in zoos is cruel and that zoos should be banned. To what extent do you agree or disagree?",
+        "breakdown": [
+          "State your position clearly in the introduction",
+          "Keep the same position all the way through — never switch sides",
+          "Develop each reason with at least one specific example",
+          "Acknowledge the opposing view briefly, but don't let it take over your answer"
+        ]
+      }
+    },
+    {
+      "id": "test-27",
+      "number": 27,
+      "task1": {
+        "id": "t1-pie-5",
+        "task": 1,
+        "type": "pie",
+        "typeLabel": "Pie Chart",
+        "title": "Method of Travel to Work: Urban vs Rural",
+        "prompt": "The charts below show the method of travel to work for people living in urban and rural areas of one country.",
+        "breakdown": [
+          "State the single biggest difference between urban and rural travel habits",
+          "Compare the same category (e.g. car use) across both charts directly",
+          "Identify which method is most common in each setting",
+          "Make sure both sets of proportions are reported, not just one"
+        ],
+        "chart": {
+          "kind": "pie",
+          "unit": "% of commuters",
+          "datasets": [
+            {
+              "label": "Urban",
+              "data": [
+                {
+                  "name": "Car",
+                  "value": 35,
+                  "color": "#34d399"
+                },
+                {
+                  "name": "Public transport",
+                  "value": 40,
+                  "color": "#fbbf24"
+                },
+                {
+                  "name": "Walking / cycling",
+                  "value": 20,
+                  "color": "#60a5fa"
+                },
+                {
+                  "name": "Other",
+                  "value": 5,
+                  "color": "#94a3b8"
+                }
+              ]
+            },
+            {
+              "label": "Rural",
+              "data": [
+                {
+                  "name": "Car",
+                  "value": 70,
+                  "color": "#34d399"
+                },
+                {
+                  "name": "Public transport",
+                  "value": 10,
+                  "color": "#fbbf24"
+                },
+                {
+                  "name": "Walking / cycling",
+                  "value": 12,
+                  "color": "#60a5fa"
+                },
+                {
+                  "name": "Other",
+                  "value": 8,
+                  "color": "#94a3b8"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-disc-6",
+        "task": 2,
+        "type": "discussion",
+        "typeLabel": "Discussion",
+        "title": "Exams vs Continuous Assessment",
+        "prompt": "Some people believe that examinations are the best way to assess a student's ability, while others think that continuous assessment throughout a course is more effective. Discuss both views and give your own opinion.",
+        "breakdown": [
+          "Give genuinely equal space to both views, even if you favour one",
+          "Use one clear body paragraph per view",
+          "State your own opinion clearly, usually in the conclusion",
+          "Explain why each view makes sense — don't just describe both sides"
+        ]
+      }
+    },
+    {
+      "id": "test-28",
+      "number": 28,
+      "task1": {
+        "id": "t1-table-5",
+        "task": 1,
+        "type": "table",
+        "typeLabel": "Table",
+        "title": "Tuition Fees and Graduate Starting Salary",
+        "prompt": "The table below shows average annual university tuition fees and average graduate starting salary by field of study.",
+        "breakdown": [
+          "Look for a relationship between tuition fees and starting salary across fields",
+          "Identify the field with the highest and lowest figures in each column",
+          "Note any field that doesn't fit the general pattern",
+          "Compare at least three fields directly, using both figures together"
+        ],
+        "chart": {
+          "kind": "table",
+          "columns": [
+            "Field of study",
+            "Annual tuition (USD)",
+            "Average starting salary (USD)"
+          ],
+          "rows": [
+            [
+              "Engineering",
+              "$12,000",
+              "$58,000"
+            ],
+            [
+              "Medicine",
+              "$25,000",
+              "$65,000"
+            ],
+            [
+              "Arts",
+              "$8,000",
+              "$34,000"
+            ],
+            [
+              "Business",
+              "$15,000",
+              "$48,000"
+            ],
+            [
+              "Education",
+              "$7,000",
+              "$36,000"
+            ]
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-adv-6",
+        "task": 2,
+        "type": "advdis",
+        "typeLabel": "Advantages / Disadvantages",
+        "title": "Rise of Vegetarian and Vegan Diets",
+        "prompt": "More people are choosing to follow a vegetarian or vegan diet than in the past. What are the advantages and disadvantages of this dietary trend?",
+        "breakdown": [
+          "Cover both advantages AND disadvantages — don't lean entirely to one side",
+          "One body paragraph per side keeps your structure clear",
+          "If asked whether one outweighs the other, answer that directly",
+          "Use specific, concrete examples rather than abstract claims"
+        ]
+      }
+    },
+    {
+      "id": "test-29",
+      "number": 29,
+      "task1": {
+        "id": "t1-process-5",
+        "task": 1,
+        "type": "process",
+        "typeLabel": "Process Diagram",
+        "title": "How a Book Is Published",
+        "prompt": "The diagram below shows the process a book goes through, from manuscript to being sold in shops.",
+        "breakdown": [
+          "Identify the start and end points of the process clearly",
+          "Use the passive voice, since a process is described, not a person's actions",
+          "Use sequencing language to connect each stage clearly",
+          "Include every step shown, in the correct order"
+        ],
+        "chart": {
+          "kind": "process",
+          "steps": [
+            "Author submits manuscript to a publisher",
+            "Manuscript reviewed and edited",
+            "Book designed and typeset",
+            "Proof copy checked for errors",
+            "Book printed and bound",
+            "Finished copies distributed to shops"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-prob-6",
+        "task": 2,
+        "type": "probsol",
+        "typeLabel": "Problem / Solution",
+        "title": "Species Extinction",
+        "prompt": "Many species of plants and animals are facing extinction due to human activity. What are the causes of this problem, and what can be done to solve it?",
+        "breakdown": [
+          "Choose 1–2 causes and develop them fully, rather than listing many briefly",
+          "Match each solution to a cause you raised, where possible",
+          "Keep causes and solutions in separate, clearly organised paragraphs",
+          "Be specific about who should act — governments, individuals, or companies"
+        ]
+      }
+    },
+    {
+      "id": "test-30",
+      "number": 30,
+      "task1": {
+        "id": "t1-map-5",
+        "task": 1,
+        "type": "map",
+        "typeLabel": "Map",
+        "title": "Proposed Changes to a City Park",
+        "prompt": "The maps below show a city park now and proposed changes to the same park.",
+        "breakdown": [
+          "This is a proposed future plan — use 'will be' language throughout",
+          "Describe each change's location relative to existing features",
+          "Separate additions, removals, and relocations clearly in your answer",
+          "Give an overview of the general direction of the proposed changes"
+        ],
+        "chart": {
+          "kind": "map",
+          "before": "Current layout",
+          "after": "Proposed layout",
+          "changes": [
+            "Children's playground to be relocated further from the road",
+            "Lake to be expanded, with a walking path added around it",
+            "Existing car park to be removed to create more green space",
+            "New café and seating area to be added near the entrance",
+            "Original rose garden to remain unchanged"
+          ]
+        }
+      },
+      "task2": {
+        "id": "t2-two-6",
+        "task": 2,
+        "type": "twopart",
+        "typeLabel": "Two-Part Question",
+        "title": "Starting a Business",
+        "prompt": "Some people choose to start their own business rather than work for an employer. Why might someone choose this path? Is this a positive or negative choice for the economy?",
+        "breakdown": [
+          "Identify and answer both distinct questions — don't merge them into one",
+          "Give roughly equal attention to each question, usually one per body paragraph",
+          "Make sure your two answers connect logically to each other",
+          "State a clear opinion even within a two-part factual question"
+        ]
+      }
+    }
+  ],
+  "taskTypeInfo": {
+    "task1Types": {
+      "line": {
+        "label": "Line Graph",
+        "icon": "TrendingUp"
+      },
+      "bar": {
+        "label": "Bar Chart",
+        "icon": "Layers"
+      },
+      "pie": {
+        "label": "Pie Chart",
+        "icon": "PieChart"
+      },
+      "table": {
+        "label": "Table",
+        "icon": "Grid"
+      },
+      "process": {
+        "label": "Process",
+        "icon": "RefreshCw"
+      },
+      "map": {
+        "label": "Map",
+        "icon": "Map"
+      }
+    },
+    "task2Types": {
+      "opinion": {
+        "label": "Opinion"
+      },
+      "discussion": {
+        "label": "Discussion"
+      },
+      "advdis": {
+        "label": "Adv / Dis"
+      },
+      "probsol": {
+        "label": "Problem / Solution"
+      },
+      "twopart": {
+        "label": "Two-Part"
+      }
+    }
+  },
+  "scoringRubrics": {
+    "task1": "Score this IELTS Academic Writing Task 1 response (a short factual report describing visual data, minimum 150 words) on 4 criteria. Each criterion gets a band from 2 to 9 in steps of 0.5.\n\n1. TASK ACHIEVEMENT — Does it cover the key features of the data? Is there a clear overview identifying the main trend(s) or comparison(s), separate from the supporting detail? Are figures used accurately and selectively (the most significant ones, not every single data point)? Is it free of opinion or speculation (Task 1 must stay objective)?\n   Band 9: fully covers requirements with a fully developed, clearly highlighted overview.\n   Band 7: covers requirements with a clear overview and well-selected supporting detail, only minor omissions.\n   Band 5: addresses requirements only partially; overview may be unclear, missing, or the data may be inaccurate or poorly selected.\n   Band 4 or below: fails to address requirements adequately; no clear overview; data is just listed, not organised.\n\n2. COHERENCE AND COHESION — Is information organised logically, generally overview-then-detail? Are paragraphs used sensibly? Are linking words and referencing natural, not overused or mechanical?\n\n3. LEXICAL RESOURCE — Is there a sufficient range of vocabulary to describe data (trends, comparisons, proportions) with some flexibility and precision? How frequent are errors in word choice, spelling, or word form?\n\n4. GRAMMATICAL RANGE AND ACCURACY — Is there a mix of simple and complex sentence structures? How frequent and how disruptive are grammar errors?",
+    "task2": "Score this IELTS Academic Writing Task 2 response (a full argumentative essay, minimum 250 words) on 4 criteria. Each criterion gets a band from 2 to 9 in steps of 0.5.\n\n1. TASK RESPONSE — Does it address ALL parts of this specific prompt? Is a clear, relevant position established and maintained throughout (for opinion-type prompts)? Are main ideas extended and supported with reasons and examples, not just asserted?\n   Band 9: fully and skilfully addresses all parts, with a fully developed position and well-supported ideas throughout.\n   Band 7: addresses all parts of the prompt with a clear position; main ideas are extended but may lack some depth.\n   Band 5: addresses the prompt only partially; position is unclear or inconsistent; limited development; may include irrelevant detail.\n   Band 4 or below: barely addresses the task; position is unclear; ideas are largely undeveloped or repetitive.\n\n2. COHERENCE AND COHESION — Is there logical paragraphing with one central idea per paragraph? Are cohesive devices and referencing used naturally, without feeling mechanical or overused?\n\n3. LEXICAL RESOURCE — Range and precision of vocabulary, including some less common items used appropriately? Is the question's own wording paraphrased naturally rather than copied? How frequent are errors in word choice, collocation, or spelling?\n\n4. GRAMMATICAL RANGE AND ACCURACY — Mix of simple and complex grammatical structures, used with control? How frequent and how severe are the errors?"
+  },
+  "_excludedAsDuplicate": "TASK1_QUESTIONS/TASK2_QUESTIONS/ALL_QUESTIONS (identical content, already nested inside tests[].task1/task2) and the five per-type breakdown constants (already embedded verbatim as each question's own .breakdown field)."
+}
